@@ -1,6 +1,6 @@
 {
   "source": "lego",
-  "generatedAt": "2026-11-23T02:44:32.242Z",
+  "generatedAt": "2026-11-30T03:26:47.477Z",
   "products": [
     {
       "id": "lego-48423",
@@ -1578,21 +1578,6 @@
       "creditUrl": "https://brickset.com"
     },
     {
-      "id": "lego-52622",
-      "title": "Floral Perfume Bottle (31383)",
-      "description": "Set LEGO Creator del 2026, 286 pezzi.",
-      "condition": "",
-      "category": "",
-      "price": 29.99,
-      "currency": "EUR",
-      "images": [
-        "https://images.brickset.com/sets/images/31383-1.jpg"
-      ],
-      "url": "https://brickset.com/sets/31383-1",
-      "credit": "Dati e immagine: Brickset",
-      "creditUrl": "https://brickset.com"
-    },
-    {
       "id": "lego-52739",
       "title": "Wild Animals: Family of Koalas (31388)",
       "description": "Set LEGO Creator del 2026, 1536 pezzi.",
@@ -1878,21 +1863,6 @@
       "creditUrl": "https://brickset.com"
     },
     {
-      "id": "lego-52994",
-      "title": "Christmas Stocking (40958)",
-      "description": "Set LEGO Seasonal del 2026, 342 pezzi.",
-      "condition": "",
-      "category": "",
-      "price": 34.99,
-      "currency": "EUR",
-      "images": [
-        "https://images.brickset.com/sets/images/40958-1.jpg"
-      ],
-      "url": "https://brickset.com/sets/40958-1",
-      "credit": "Dati e immagine: Brickset",
-      "creditUrl": "https://brickset.com"
-    },
-    {
       "id": "lego-34484",
       "title": "Hogwarts Desktop Kit (41811)",
       "description": "Set LEGO Dots del 2023, 856 pezzi.",
@@ -2148,21 +2118,6 @@
       "creditUrl": "https://brickset.com"
     },
     {
-      "id": "lego-51738",
-      "title": "Heartlake City Fashion Show (42685)",
-      "description": "Set LEGO Friends del 2026, 410 pezzi.",
-      "condition": "",
-      "category": "",
-      "price": 49.99,
-      "currency": "EUR",
-      "images": [
-        "https://images.brickset.com/sets/images/42685-1.jpg"
-      ],
-      "url": "https://brickset.com/sets/42685-1",
-      "credit": "Dati e immagine: Brickset",
-      "creditUrl": "https://brickset.com"
-    },
-    {
       "id": "lego-51739",
       "title": "Fun Indoor Playground (42686)",
       "description": "Set LEGO Friends del 2026, 668 pezzi.",
@@ -2249,6 +2204,51 @@
         "https://images.brickset.com/sets/images/42696-1.jpg"
       ],
       "url": "https://brickset.com/sets/42696-1",
+      "credit": "Dati e immagine: Brickset",
+      "creditUrl": "https://brickset.com"
+    },
+    {
+      "id": "lego-52656",
+      "title": "Creative Dollhouse Suitcase (42697)",
+      "description": "Set LEGO Friends del 2026, 355 pezzi.",
+      "condition": "",
+      "category": "",
+      "price": 49.99,
+      "currency": "EUR",
+      "images": [
+        "https://images.brickset.com/sets/images/42697-1.jpg"
+      ],
+      "url": "https://brickset.com/sets/42697-1",
+      "credit": "Dati e immagine: Brickset",
+      "creditUrl": "https://brickset.com"
+    },
+    {
+      "id": "lego-52657",
+      "title": "LEGO Friends Advent Calendar 2026 (42698)",
+      "description": "Set LEGO Friends del 2026, 211 pezzi.",
+      "condition": "",
+      "category": "",
+      "price": 26.99,
+      "currency": "EUR",
+      "images": [
+        "https://images.brickset.com/sets/images/42698-1.jpg"
+      ],
+      "url": "https://brickset.com/sets/42698-1",
+      "credit": "Dati e immagine: Brickset",
+      "creditUrl": "https://brickset.com"
+    },
+    {
+      "id": "lego-51747",
+      "title": "Beach House with Seals (42699)",
+      "description": "Set LEGO Friends del 2026, 400 pezzi.",
+      "condition": "",
+      "category": "",
+      "price": 49.99,
+      "currency": "EUR",
+      "images": [
+        "https://images.brickset.com/sets/images/42699-1.jpg"
+      ],
+      "url": "https://brickset.com/sets/42699-1",
       "credit": "Dati e immagine: Brickset",
       "creditUrl": "https://brickset.com"
     }
