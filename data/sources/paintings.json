@@ -1,6 +1,6 @@
 {
   "source": "paintings",
-  "generatedAt": "2026-11-04T12:13:32.913Z",
+  "generatedAt": "2026-12-01T10:52:34.564Z",
   "products": [
     {
       "id": "painting-leonardo-da-vinci-salvator-mundi-c-1500-oil-on-walnut-45-4-65-6-cm-jpg",
@@ -781,6 +781,21 @@
       "url": "https://en.wikipedia.org/wiki/List_of_most_expensive_paintings",
       "credit": "Immagine: Édouard Manet, Public domain, da Wikimedia Commons",
       "creditUrl": "https://commons.wikimedia.org/wiki/File:%C3%89douard_Manet_-_Jeanne_(Spring).jpg"
+    },
+    {
+      "id": "painting-wassily-kandinsky-betonte-ecken-jpg",
+      "title": "Betonte Ecken",
+      "description": "Dipinto di Wassily Kandinsky, 1922-1923. Venduto nel 2026.",
+      "condition": "",
+      "category": "",
+      "price": 85800000,
+      "currency": "USD",
+      "images": [
+        "https://thumb.wikimedia.org/wikipedia/commons/thumb/3/37/Wassily_Kandinsky_-_Betonte_Ecken.jpg/960px-Wassily_Kandinsky_-_Betonte_Ecken.jpg?utm_source=en.wikipedia.org&utm_campaign=imageinfo&utm_content=thumbnail"
+      ],
+      "url": "https://en.wikipedia.org/wiki/List_of_most_expensive_paintings",
+      "credit": "Immagine: Wassily Kandinsky, Public domain, da Wikimedia Commons",
+      "creditUrl": "https://commons.wikimedia.org/wiki/File:Wassily_Kandinsky_-_Betonte_Ecken.jpg"
     },
     {
       "id": "painting-vincent-van-gogh-cabanes-de-bois-parmi-les-oliviers-et-cypr-s-f-623-jpg",
