@@ -1,6 +1,6 @@
 {
   "source": "lego",
-  "generatedAt": "2026-11-30T03:26:47.477Z",
+  "generatedAt": "2026-12-07T03:28:31.911Z",
   "products": [
     {
       "id": "lego-48423",
@@ -1233,21 +1233,6 @@
       "creditUrl": "https://brickset.com"
     },
     {
-      "id": "lego-51973",
-      "title": "Grannies with Bingo and Bluey (11216)",
-      "description": "Set LEGO Bluey del 2026, 80 pezzi.",
-      "condition": "",
-      "category": "",
-      "price": 14.99,
-      "currency": "EUR",
-      "images": [
-        "https://images.brickset.com/sets/images/11216-1.jpg"
-      ],
-      "url": "https://brickset.com/sets/11216-1",
-      "credit": "Dati e immagine: Brickset",
-      "creditUrl": "https://brickset.com"
-    },
-    {
       "id": "lego-51974",
       "title": "Brick-Built Bluey Family (11217)",
       "description": "Set LEGO Bluey del 2026, 466 pezzi.",
@@ -1274,36 +1259,6 @@
         "https://images.brickset.com/sets/images/11221-1.jpg"
       ],
       "url": "https://brickset.com/sets/11221-1",
-      "credit": "Dati e immagine: Brickset",
-      "creditUrl": "https://brickset.com"
-    },
-    {
-      "id": "lego-52539",
-      "title": "Bookshop: Book Nook (11379)",
-      "description": "Set LEGO Icons del 2026, 1690 pezzi.",
-      "condition": "",
-      "category": "",
-      "price": 129.99,
-      "currency": "EUR",
-      "images": [
-        "https://images.brickset.com/sets/images/11379-1.jpg"
-      ],
-      "url": "https://brickset.com/sets/11379-1",
-      "credit": "Dati e immagine: Brickset",
-      "creditUrl": "https://brickset.com"
-    },
-    {
-      "id": "lego-52991",
-      "title": "Dragon Ball: Shenron & Goku (11390)",
-      "description": "Set LEGO Icons del 2026, 1764 pezzi.",
-      "condition": "",
-      "category": "",
-      "price": 139.99,
-      "currency": "EUR",
-      "images": [
-        "https://images.brickset.com/sets/images/11390-1.jpg"
-      ],
-      "url": "https://brickset.com/sets/11390-1",
       "credit": "Dati e immagine: Brickset",
       "creditUrl": "https://brickset.com"
     },
@@ -1563,23 +1518,8 @@
       "creditUrl": "https://brickset.com"
     },
     {
-      "id": "lego-52926",
-      "title": "Gustav Klimt - The Kiss (31221)",
-      "description": "Set LEGO Art del 2026, 4000 pezzi.",
-      "condition": "",
-      "category": "",
-      "price": 299.99,
-      "currency": "EUR",
-      "images": [
-        "https://images.brickset.com/sets/images/31221-1.jpg"
-      ],
-      "url": "https://brickset.com/sets/31221-1",
-      "credit": "Dati e immagine: Brickset",
-      "creditUrl": "https://brickset.com"
-    },
-    {
       "id": "lego-52739",
-      "title": "Wild Animals: Family of Koalas (31388)",
+      "title": "Family of Koalas (31388)",
       "description": "Set LEGO Creator del 2026, 1536 pezzi.",
       "condition": "",
       "category": "",
@@ -1634,21 +1574,6 @@
         "https://images.brickset.com/sets/images/31392-1.jpg"
       ],
       "url": "https://brickset.com/sets/31392-1",
-      "credit": "Dati e immagine: Brickset",
-      "creditUrl": "https://brickset.com"
-    },
-    {
-      "id": "lego-52740",
-      "title": "Forest Animals: Grey Wolf (31393)",
-      "description": "Set LEGO Creator del 2026, 657 pezzi.",
-      "condition": "",
-      "category": "",
-      "price": 49.99,
-      "currency": "EUR",
-      "images": [
-        "https://images.brickset.com/sets/images/31393-1.jpg"
-      ],
-      "url": "https://brickset.com/sets/31393-1",
       "credit": "Dati e immagine: Brickset",
       "creditUrl": "https://brickset.com"
     },
@@ -2249,6 +2174,81 @@
         "https://images.brickset.com/sets/images/42699-1.jpg"
       ],
       "url": "https://brickset.com/sets/42699-1",
+      "credit": "Dati e immagine: Brickset",
+      "creditUrl": "https://brickset.com"
+    },
+    {
+      "id": "lego-52658",
+      "title": "Candy & Cupcake Ferris Wheel (42700)",
+      "description": "Set LEGO Friends del 2026, 602 pezzi.",
+      "condition": "",
+      "category": "",
+      "price": 59.99,
+      "currency": "EUR",
+      "images": [
+        "https://images.brickset.com/sets/images/42700-1.jpg"
+      ],
+      "url": "https://brickset.com/sets/42700-1",
+      "credit": "Dati e immagine: Brickset",
+      "creditUrl": "https://brickset.com"
+    },
+    {
+      "id": "lego-52764",
+      "title": "Koala Habitat & Care Centre (42701)",
+      "description": "Set LEGO Friends del 2026, 521 pezzi.",
+      "condition": "",
+      "category": "",
+      "price": 64.99,
+      "currency": "EUR",
+      "images": [
+        "https://images.brickset.com/sets/images/42701-1.jpg"
+      ],
+      "url": "https://brickset.com/sets/42701-1",
+      "credit": "Dati e immagine: Brickset",
+      "creditUrl": "https://brickset.com"
+    },
+    {
+      "id": "lego-52659",
+      "title": "Spinning Flower & Fairy Teacup Ride (42702)",
+      "description": "Set LEGO Friends del 2026, 321 pezzi.",
+      "condition": "",
+      "category": "",
+      "price": 39.99,
+      "currency": "EUR",
+      "images": [
+        "https://images.brickset.com/sets/images/42702-1.jpg"
+      ],
+      "url": "https://brickset.com/sets/42702-1",
+      "credit": "Dati e immagine: Brickset",
+      "creditUrl": "https://brickset.com"
+    },
+    {
+      "id": "lego-52660",
+      "title": "Mermaid Roller Coaster Ride (42703)",
+      "description": "Set LEGO Friends del 2026, 864 pezzi.",
+      "condition": "",
+      "category": "",
+      "price": 99.99,
+      "currency": "EUR",
+      "images": [
+        "https://images.brickset.com/sets/images/42703-1.jpg"
+      ],
+      "url": "https://brickset.com/sets/42703-1",
+      "credit": "Dati e immagine: Brickset",
+      "creditUrl": "https://brickset.com"
+    },
+    {
+      "id": "lego-52661",
+      "title": "Heartlake City Grand Hotel (42704)",
+      "description": "Set LEGO Friends del 2026, 1406 pezzi.",
+      "condition": "",
+      "category": "",
+      "price": 149.99,
+      "currency": "EUR",
+      "images": [
+        "https://images.brickset.com/sets/images/42704-1.jpg"
+      ],
+      "url": "https://brickset.com/sets/42704-1",
       "credit": "Dati e immagine: Brickset",
       "creditUrl": "https://brickset.com"
     }
