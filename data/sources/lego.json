@@ -1,6 +1,6 @@
 {
   "source": "lego",
-  "generatedAt": "2026-12-07T03:28:31.911Z",
+  "generatedAt": "2026-12-14T10:00:30.058Z",
   "products": [
     {
       "id": "lego-48423",
@@ -1323,21 +1323,6 @@
       "creditUrl": "https://brickset.com"
     },
     {
-      "id": "lego-52439",
-      "title": "E.T. the Extra-Terrestrial (21370)",
-      "description": "Set LEGO Ideas del 2026, 1226 pezzi.",
-      "condition": "",
-      "category": "",
-      "price": 129.99,
-      "currency": "EUR",
-      "images": [
-        "https://images.brickset.com/sets/images/21370-1.jpg"
-      ],
-      "url": "https://brickset.com/sets/21370-1",
-      "credit": "Dati e immagine: Brickset",
-      "creditUrl": "https://brickset.com"
-    },
-    {
       "id": "lego-53313",
       "title": "Downton Abbey (21373)",
       "description": "Set LEGO Ideas del 2026, 4711 pezzi.",
@@ -1424,21 +1409,6 @@
         "https://images.brickset.com/sets/images/21592-1.jpg"
       ],
       "url": "https://brickset.com/sets/21592-1",
-      "credit": "Dati e immagine: Brickset",
-      "creditUrl": "https://brickset.com"
-    },
-    {
-      "id": "lego-51774",
-      "title": "First Night Adventure (21593)",
-      "description": "Set LEGO Minecraft del 2026, 301 pezzi.",
-      "condition": "",
-      "category": "",
-      "price": 29.99,
-      "currency": "EUR",
-      "images": [
-        "https://images.brickset.com/sets/images/21593-1.jpg"
-      ],
-      "url": "https://brickset.com/sets/21593-1",
       "credit": "Dati e immagine: Brickset",
       "creditUrl": "https://brickset.com"
     },
@@ -1754,36 +1724,6 @@
         "https://images.brickset.com/sets/images/40873-1.jpg"
       ],
       "url": "https://brickset.com/sets/40873-1",
-      "credit": "Dati e immagine: Brickset",
-      "creditUrl": "https://brickset.com"
-    },
-    {
-      "id": "lego-53194",
-      "title": "Santa's Holiday Countdown (40874)",
-      "description": "Set LEGO Seasonal del 2026, 873 pezzi.",
-      "condition": "",
-      "category": "",
-      "price": 59.99,
-      "currency": "EUR",
-      "images": [
-        "https://images.brickset.com/sets/images/40874-1.jpg"
-      ],
-      "url": "https://brickset.com/sets/40874-1",
-      "credit": "Dati e immagine: Brickset",
-      "creditUrl": "https://brickset.com"
-    },
-    {
-      "id": "lego-52990",
-      "title": "Avengers: Doomsday Heroes & Villain (40880)",
-      "description": "Set LEGO BrickHeadz del 2026, 467 pezzi.",
-      "condition": "",
-      "category": "",
-      "price": 39.99,
-      "currency": "EUR",
-      "images": [
-        "https://images.brickset.com/sets/images/40880-1.jpg"
-      ],
-      "url": "https://brickset.com/sets/40880-1",
       "credit": "Dati e immagine: Brickset",
       "creditUrl": "https://brickset.com"
     },
@@ -2249,6 +2189,66 @@
         "https://images.brickset.com/sets/images/42704-1.jpg"
       ],
       "url": "https://brickset.com/sets/42704-1",
+      "credit": "Dati e immagine: Brickset",
+      "creditUrl": "https://brickset.com"
+    },
+    {
+      "id": "lego-52662",
+      "title": "Cosy Autumn Forest Cabin (42705)",
+      "description": "Set LEGO Friends del 2026, 1229 pezzi.",
+      "condition": "",
+      "category": "",
+      "price": 99.99,
+      "currency": "EUR",
+      "images": [
+        "https://images.brickset.com/sets/images/42705-1.jpg"
+      ],
+      "url": "https://brickset.com/sets/42705-1",
+      "credit": "Dati e immagine: Brickset",
+      "creditUrl": "https://brickset.com"
+    },
+    {
+      "id": "lego-51822",
+      "title": "Cristiano Ronaldo – Football Legend (43016)",
+      "description": "Set LEGO Editions del 2026, 854 pezzi.",
+      "condition": "",
+      "category": "",
+      "price": 79.99,
+      "currency": "EUR",
+      "images": [
+        "https://images.brickset.com/sets/images/43016-1.jpg"
+      ],
+      "url": "https://brickset.com/sets/43016-1",
+      "credit": "Dati e immagine: Brickset",
+      "creditUrl": "https://brickset.com"
+    },
+    {
+      "id": "lego-52646",
+      "title": "Lionel Messi - Celebration (43018)",
+      "description": "Set LEGO Editions del 2026, 1427 pezzi.",
+      "condition": "",
+      "category": "",
+      "price": 179.99,
+      "currency": "EUR",
+      "images": [
+        "https://images.brickset.com/sets/images/43018-1.jpg"
+      ],
+      "url": "https://brickset.com/sets/43018-1",
+      "credit": "Dati e immagine: Brickset",
+      "creditUrl": "https://brickset.com"
+    },
+    {
+      "id": "lego-53297",
+      "title": "Nike Air Force 1 (43026)",
+      "description": "Set LEGO Nike del 2026, 1093 pezzi.",
+      "condition": "",
+      "category": "",
+      "price": 99.99,
+      "currency": "EUR",
+      "images": [
+        "https://images.brickset.com/sets/images/43026-1.jpg"
+      ],
+      "url": "https://brickset.com/sets/43026-1",
       "credit": "Dati e immagine: Brickset",
       "creditUrl": "https://brickset.com"
     }
