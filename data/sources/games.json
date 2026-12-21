@@ -1,17 +1,17 @@
 {
   "source": "games",
-  "generatedAt": "2026-12-14T09:59:16.091Z",
+  "generatedAt": "2026-12-21T01:15:31.864Z",
   "products": [
     {
       "id": "game-331996",
       "title": "Dressmaker",
-      "description": "Uscito nel 2026. Recensioni positive su Steam: 99% di 23.904.",
+      "description": "Uscito nel 2026. Recensioni positive su Steam: 99% di 24.379.",
       "condition": "",
       "category": "",
       "price": 14.99,
       "currency": "USD",
       "images": [
-        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4019220/7f07d1dd7a97e00694481ee7747940989dc5820c/capsule_231x87.jpg?t=1796732691"
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4019220/7f07d1dd7a97e00694481ee7747940989dc5820c/capsule_231x87.jpg?t=1797584132"
       ],
       "url": "https://store.steampowered.com/app/4019220",
       "credit": "Dati: CheapShark. Immagine: Steam",
@@ -20,7 +20,7 @@
     {
       "id": "game-203652",
       "title": "A Short Hike",
-      "description": "Uscito nel 2019. Recensioni positive su Steam: 99% di 12.816.",
+      "description": "Uscito nel 2019. Recensioni positive su Steam: 99% di 12.835.",
       "condition": "",
       "category": "",
       "price": 7.99,
@@ -35,7 +35,7 @@
     {
       "id": "game-259057",
       "title": "Papas Freezeria Deluxe",
-      "description": "Uscito nel 2023. Recensioni positive su Steam: 99% di 9630.",
+      "description": "Uscito nel 2023. Recensioni positive su Steam: 99% di 9637.",
       "condition": "",
       "category": "",
       "price": 5.99,
@@ -50,7 +50,7 @@
     {
       "id": "game-315892",
       "title": "Creature Kitchen",
-      "description": "Uscito nel 2026. Recensioni positive su Steam: 99% di 8850.",
+      "description": "Uscito nel 2026. Recensioni positive su Steam: 99% di 8882.",
       "condition": "",
       "category": "",
       "price": 7.99,
@@ -65,7 +65,7 @@
     {
       "id": "game-327794",
       "title": "Endacopia",
-      "description": "Uscito nel 2026. Recensioni positive su Steam: 99% di 8396.",
+      "description": "Uscito nel 2026. Recensioni positive su Steam: 99% di 8456.",
       "condition": "",
       "category": "",
       "price": 16.5,
@@ -80,7 +80,7 @@
     {
       "id": "game-283205",
       "title": "TOEM: A Photo Adventure",
-      "description": "Recensioni positive su Steam: 99% di 3562.",
+      "description": "Recensioni positive su Steam: 99% di 3573.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -93,24 +93,9 @@
       "creditUrl": "https://www.cheapshark.com"
     },
     {
-      "id": "game-338830",
-      "title": "Am I Nima",
-      "description": "Uscito nel 2026. Recensioni positive su Steam: 99% di 2978.",
-      "condition": "",
-      "category": "",
-      "price": 17.99,
-      "currency": "USD",
-      "images": [
-        "https://cdn.akamai.steamstatic.com/steam/apps/3224600/header.jpg"
-      ],
-      "url": "https://store.steampowered.com/app/3224600",
-      "credit": "Dati: CheapShark. Immagine: Steam",
-      "creditUrl": "https://www.cheapshark.com"
-    },
-    {
       "id": "game-326995",
       "title": "The Mermaid Mask",
-      "description": "Uscito nel 2026. Recensioni positive su Steam: 99% di 2504.",
+      "description": "Uscito nel 2026. Recensioni positive su Steam: 99% di 2523.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -125,7 +110,7 @@
     {
       "id": "game-242613",
       "title": "Patricks Parabox",
-      "description": "Uscito nel 2022. Recensioni positive su Steam: 99% di 2296.",
+      "description": "Uscito nel 2022. Recensioni positive su Steam: 99% di 2297.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -140,7 +125,7 @@
     {
       "id": "game-242352",
       "title": "The Upturned",
-      "description": "Uscito nel 2022. Recensioni positive su Steam: 99% di 2193.",
+      "description": "Uscito nel 2022. Recensioni positive su Steam: 99% di 2195.",
       "condition": "",
       "category": "",
       "price": 9.99,
@@ -155,7 +140,7 @@
     {
       "id": "game-150036",
       "title": "Stardew Valley",
-      "description": "Uscito nel 2016. Recensioni positive su Steam: 98% di 399.218.",
+      "description": "Uscito nel 2016. Recensioni positive su Steam: 98% di 399.552.",
       "condition": "",
       "category": "",
       "price": 14.99,
@@ -170,7 +155,7 @@
     {
       "id": "game-36",
       "title": "Portal 2",
-      "description": "Uscito nel 2011. Recensioni positive su Steam: 98% di 175.524.",
+      "description": "Uscito nel 2011. Recensioni positive su Steam: 98% di 175.690.",
       "condition": "",
       "category": "",
       "price": 9.99,
@@ -185,7 +170,7 @@
     {
       "id": "game-196149",
       "title": "Hades",
-      "description": "Uscito nel 2020. Recensioni positive su Steam: 98% di 143.813.",
+      "description": "Uscito nel 2020. Recensioni positive su Steam: 98% di 143.904.",
       "condition": "",
       "category": "",
       "price": 24.99,
@@ -200,7 +185,7 @@
     {
       "id": "game-150308",
       "title": "Factorio",
-      "description": "Uscito nel 2020. Recensioni positive su Steam: 98% di 119.526.",
+      "description": "Uscito nel 2020. Recensioni positive su Steam: 98% di 119.645.",
       "condition": "",
       "category": "",
       "price": 35,
@@ -215,7 +200,7 @@
     {
       "id": "game-281345",
       "title": "Balatro",
-      "description": "Uscito nel 2024. Recensioni positive su Steam: 98% di 106.442.",
+      "description": "Uscito nel 2024. Recensioni positive su Steam: 98% di 106.597.",
       "condition": "",
       "category": "",
       "price": 14.99,
@@ -230,7 +215,7 @@
     {
       "id": "game-199910",
       "title": "Totally Accurate Battle Simulator",
-      "description": "Uscito nel 2019. Recensioni positive su Steam: 98% di 85.705.",
+      "description": "Uscito nel 2019. Recensioni positive su Steam: 98% di 85.754.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -245,7 +230,7 @@
     {
       "id": "game-82",
       "title": "Portal",
-      "description": "Uscito nel 2007. Recensioni positive su Steam: 98% di 85.582.",
+      "description": "Uscito nel 2007. Recensioni positive su Steam: 98% di 85.702.",
       "condition": "",
       "category": "",
       "price": 9.99,
@@ -260,7 +245,7 @@
     {
       "id": "game-147951",
       "title": "Slime Rancher",
-      "description": "Uscito nel 2017. Recensioni positive su Steam: 98% di 66.247.",
+      "description": "Uscito nel 2017. Recensioni positive su Steam: 98% di 66.335.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -275,7 +260,7 @@
     {
       "id": "game-207442",
       "title": "Half-Life: Alyx",
-      "description": "Uscito nel 2020. Recensioni positive su Steam: 98% di 62.134.",
+      "description": "Uscito nel 2020. Recensioni positive su Steam: 98% di 62.194.",
       "condition": "",
       "category": "",
       "price": 59.99,
@@ -290,7 +275,7 @@
     {
       "id": "game-304135",
       "title": "DELTARUNE",
-      "description": "Uscito nel 2025. Recensioni positive su Steam: 98% di 55.641.",
+      "description": "Uscito nel 2025. Recensioni positive su Steam: 98% di 55.592.",
       "condition": "",
       "category": "",
       "price": 24.99,
@@ -305,7 +290,7 @@
     {
       "id": "game-256566",
       "title": "Pizza Tower",
-      "description": "Uscito nel 2023. Recensioni positive su Steam: 98% di 45.857.",
+      "description": "Uscito nel 2023. Recensioni positive su Steam: 98% di 45.883.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -320,7 +305,7 @@
     {
       "id": "game-219098",
       "title": "The Henry Stickmin Collection",
-      "description": "Uscito nel 2020. Recensioni positive su Steam: 98% di 41.425.",
+      "description": "Uscito nel 2020. Recensioni positive su Steam: 98% di 41.459.",
       "condition": "",
       "category": "",
       "price": 14.99,
@@ -335,7 +320,7 @@
     {
       "id": "game-163875",
       "title": "OneShot",
-      "description": "Uscito nel 2026. Recensioni positive su Steam: 98% di 33.338.",
+      "description": "Uscito nel 2026. Recensioni positive su Steam: 98% di 33.453.",
       "condition": "",
       "category": "",
       "price": 9.99,
@@ -350,7 +335,7 @@
     {
       "id": "game-173893",
       "title": "A Hat in Time",
-      "description": "Uscito nel 2017. Recensioni positive su Steam: 98% di 29.423.",
+      "description": "Uscito nel 2017. Recensioni positive su Steam: 98% di 29.439.",
       "condition": "",
       "category": "",
       "price": 29.99,
@@ -365,7 +350,7 @@
     {
       "id": "game-171629",
       "title": "VTOL VR",
-      "description": "Recensioni positive su Steam: 98% di 17.246.",
+      "description": "Recensioni positive su Steam: 98% di 17.261.",
       "condition": "",
       "category": "",
       "price": 29.99,
@@ -378,24 +363,9 @@
       "creditUrl": "https://www.cheapshark.com"
     },
     {
-      "id": "game-290242",
-      "title": "Crime Scene Cleaner",
-      "description": "Uscito nel 2024. Recensioni positive su Steam: 98% di 16.090.",
-      "condition": "",
-      "category": "",
-      "price": 29.99,
-      "currency": "USD",
-      "images": [
-        "https://cdn.akamai.steamstatic.com/steam/apps/1040200/header.jpg"
-      ],
-      "url": "https://store.steampowered.com/app/1040200",
-      "credit": "Dati: CheapShark. Immagine: Steam",
-      "creditUrl": "https://www.cheapshark.com"
-    },
-    {
       "id": "game-227946",
       "title": "Before Your Eyes",
-      "description": "Uscito nel 2021. Recensioni positive su Steam: 98% di 16.089.",
+      "description": "Uscito nel 2021. Recensioni positive su Steam: 98% di 16.231.",
       "condition": "",
       "category": "",
       "price": 9.99,
@@ -408,9 +378,24 @@
       "creditUrl": "https://www.cheapshark.com"
     },
     {
+      "id": "game-290242",
+      "title": "Crime Scene Cleaner",
+      "description": "Uscito nel 2024. Recensioni positive su Steam: 98% di 16.117.",
+      "condition": "",
+      "category": "",
+      "price": 49.98,
+      "currency": "USD",
+      "images": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/1040200/header.jpg"
+      ],
+      "url": "https://store.steampowered.com/app/1040200",
+      "credit": "Dati: CheapShark. Immagine: Steam",
+      "creditUrl": "https://www.cheapshark.com"
+    },
+    {
       "id": "game-268464",
       "title": "Chants of Sennaar",
-      "description": "Uscito nel 2023. Recensioni positive su Steam: 98% di 13.706.",
+      "description": "Uscito nel 2023. Recensioni positive su Steam: 98% di 13.779.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -425,7 +410,7 @@
     {
       "id": "game-247074",
       "title": "Neon White",
-      "description": "Uscito nel 2022. Recensioni positive su Steam: 98% di 12.843.",
+      "description": "Uscito nel 2022. Recensioni positive su Steam: 98% di 12.858.",
       "condition": "",
       "category": "",
       "price": 24.99,
@@ -440,7 +425,7 @@
     {
       "id": "game-225598",
       "title": "Wobbledogs",
-      "description": "Recensioni positive su Steam: 98% di 12.175.",
+      "description": "Recensioni positive su Steam: 98% di 12.197.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -455,7 +440,7 @@
     {
       "id": "game-301000",
       "title": "White Knuckle",
-      "description": "Recensioni positive su Steam: 98% di 11.716.",
+      "description": "Recensioni positive su Steam: 98% di 11.840.",
       "condition": "",
       "category": "",
       "price": 16.99,
@@ -470,7 +455,7 @@
     {
       "id": "game-270563",
       "title": "Bomb Rush Cyberfunk",
-      "description": "Uscito nel 2023. Recensioni positive su Steam: 98% di 10.472.",
+      "description": "Uscito nel 2023. Recensioni positive su Steam: 98% di 10.478.",
       "condition": "",
       "category": "",
       "price": 39.99,
@@ -485,7 +470,7 @@
     {
       "id": "game-299389",
       "title": "Look Outside",
-      "description": "Uscito nel 2025. Recensioni positive su Steam: 98% di 10.400.",
+      "description": "Uscito nel 2025. Recensioni positive su Steam: 98% di 10.436.",
       "condition": "",
       "category": "",
       "price": 9.99,
@@ -498,24 +483,9 @@
       "creditUrl": "https://www.cheapshark.com"
     },
     {
-      "id": "game-334508",
-      "title": "Probably Stolen - Cyberpunk Shopkeeper Sim",
-      "description": "Recensioni positive su Steam: 98% di 10.104.",
-      "condition": "",
-      "category": "",
-      "price": 19.99,
-      "currency": "USD",
-      "images": [
-        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4348910/be61ce037f66c9a5dc4a8c3ed940cff8af40cfbd/capsule_231x87_alt_assets_3.jpg?t=1796994197"
-      ],
-      "url": "https://store.steampowered.com/app/4348910",
-      "credit": "Dati: CheapShark. Immagine: Steam",
-      "creditUrl": "https://www.cheapshark.com"
-    },
-    {
       "id": "game-226200",
       "title": "The Room 4: Old Sins",
-      "description": "Uscito nel 2021. Recensioni positive su Steam: 98% di 9165.",
+      "description": "Uscito nel 2021. Recensioni positive su Steam: 98% di 9170.",
       "condition": "",
       "category": "",
       "price": 8.99,
@@ -530,7 +500,7 @@
     {
       "id": "game-171870",
       "title": "West of Loathing",
-      "description": "Uscito nel 2017. Recensioni positive su Steam: 98% di 8724.",
+      "description": "Uscito nel 2017. Recensioni positive su Steam: 98% di 8730.",
       "condition": "",
       "category": "",
       "price": 10.99,
@@ -545,7 +515,7 @@
     {
       "id": "game-146431",
       "title": "Keep Talking and Nobody Explodes",
-      "description": "Uscito nel 2015. Recensioni positive su Steam: 98% di 8167.",
+      "description": "Uscito nel 2015. Recensioni positive su Steam: 98% di 8169.",
       "condition": "",
       "category": "",
       "price": 14.99,
@@ -560,7 +530,7 @@
     {
       "id": "game-251074",
       "title": "Trombone Champ",
-      "description": "Uscito nel 2022. Recensioni positive su Steam: 98% di 7205.",
+      "description": "Uscito nel 2022. Recensioni positive su Steam: 98% di 7211.",
       "condition": "",
       "category": "",
       "price": 14.99,
@@ -575,7 +545,7 @@
     {
       "id": "game-336867",
       "title": "Casualties: Unknown",
-      "description": "Uscito nel 2026. Recensioni positive su Steam: 98% di 6930.",
+      "description": "Uscito nel 2026. Recensioni positive su Steam: 98% di 7165.",
       "condition": "",
       "category": "",
       "price": 22.99,
@@ -590,7 +560,7 @@
     {
       "id": "game-250606",
       "title": "The Case of the Golden Idol",
-      "description": "Uscito nel 2022. Recensioni positive su Steam: 98% di 6665.",
+      "description": "Uscito nel 2022. Recensioni positive su Steam: 98% di 6675.",
       "condition": "",
       "category": "",
       "price": 17.99,
@@ -605,7 +575,7 @@
     {
       "id": "game-296703",
       "title": "Threefold Recital",
-      "description": "Uscito nel 2025. Recensioni positive su Steam: 98% di 5188.",
+      "description": "Uscito nel 2025. Recensioni positive su Steam: 98% di 5190.",
       "condition": "",
       "category": "",
       "price": 14.99,
@@ -620,7 +590,7 @@
     {
       "id": "game-176309",
       "title": "Finding Paradise",
-      "description": "Uscito nel 2017. Recensioni positive su Steam: 98% di 5098.",
+      "description": "Uscito nel 2017. Recensioni positive su Steam: 98% di 5102.",
       "condition": "",
       "category": "",
       "price": 9.99,
@@ -635,7 +605,7 @@
     {
       "id": "game-256266",
       "title": "A Space for the Unbound",
-      "description": "Uscito nel 2023. Recensioni positive su Steam: 98% di 4507.",
+      "description": "Uscito nel 2023. Recensioni positive su Steam: 98% di 4528.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -650,7 +620,7 @@
     {
       "id": "game-203634",
       "title": "Kindergarten 2",
-      "description": "Uscito nel 2019. Recensioni positive su Steam: 98% di 4486.",
+      "description": "Uscito nel 2019. Recensioni positive su Steam: 98% di 4488.",
       "condition": "",
       "category": "",
       "price": 14.99,
@@ -665,7 +635,7 @@
     {
       "id": "game-230887",
       "title": "Scarlet Hollow",
-      "description": "Uscito nel 2025. Recensioni positive su Steam: 98% di 4447.",
+      "description": "Uscito nel 2025. Recensioni positive su Steam: 98% di 4467.",
       "condition": "",
       "category": "",
       "price": 29.99,
@@ -678,27 +648,12 @@
       "creditUrl": "https://www.cheapshark.com"
     },
     {
-      "id": "game-337672",
-      "title": "just volleyball",
-      "description": "Uscito nel 2026. Recensioni positive su Steam: 98% di 4354.",
-      "condition": "",
-      "category": "",
-      "price": 7.99,
-      "currency": "USD",
-      "images": [
-        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5037200/9b8e9e36b07f2aa8de2b1199fcbcf0bcb941e612/capsule_231x87.jpg?t=1794852941"
-      ],
-      "url": "https://store.steampowered.com/app/5037200",
-      "credit": "Dati: CheapShark. Immagine: Steam",
-      "creditUrl": "https://www.cheapshark.com"
-    },
-    {
       "id": "game-284515",
       "title": "Minishoot Adventures",
-      "description": "Uscito nel 2024. Recensioni positive su Steam: 98% di 4249.",
+      "description": "Uscito nel 2024. Recensioni positive su Steam: 98% di 4254.",
       "condition": "",
       "category": "",
-      "price": 14.99,
+      "price": 27.98,
       "currency": "USD",
       "images": [
         "https://cdn.akamai.steamstatic.com/steam/apps/1634860/header.jpg"
@@ -710,7 +665,7 @@
     {
       "id": "game-254106",
       "title": "Lil Gator Game",
-      "description": "Uscito nel 2022. Recensioni positive su Steam: 98% di 4067.",
+      "description": "Uscito nel 2022. Recensioni positive su Steam: 98% di 4068.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -725,7 +680,7 @@
     {
       "id": "game-284388",
       "title": "Felvidek",
-      "description": "Uscito nel 2024. Recensioni positive su Steam: 98% di 3762.",
+      "description": "Uscito nel 2024. Recensioni positive su Steam: 98% di 3766.",
       "condition": "",
       "category": "",
       "price": 10.99,
@@ -740,7 +695,7 @@
     {
       "id": "game-300458",
       "title": "Touhou Mystias Izakaya",
-      "description": "Uscito nel 2021. Recensioni positive su Steam: 98% di 3647.",
+      "description": "Uscito nel 2021. Recensioni positive su Steam: 98% di 3653.",
       "condition": "",
       "category": "",
       "price": 5.99,
@@ -753,9 +708,24 @@
       "creditUrl": "https://www.cheapshark.com"
     },
     {
+      "id": "game-338830",
+      "title": "Am I Nima",
+      "description": "Uscito nel 2026. Recensioni positive su Steam: 98% di 3304.",
+      "condition": "",
+      "category": "",
+      "price": 17.99,
+      "currency": "USD",
+      "images": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/3224600/header.jpg"
+      ],
+      "url": "https://store.steampowered.com/app/3224600",
+      "credit": "Dati: CheapShark. Immagine: Steam",
+      "creditUrl": "https://www.cheapshark.com"
+    },
+    {
       "id": "game-294151",
       "title": "Homicipher",
-      "description": "Uscito nel 2024. Recensioni positive su Steam: 98% di 3121.",
+      "description": "Uscito nel 2024. Recensioni positive su Steam: 98% di 3126.",
       "condition": "",
       "category": "",
       "price": 13.99,
@@ -770,7 +740,7 @@
     {
       "id": "game-276365",
       "title": "Loddlenaut",
-      "description": "Uscito nel 2023. Recensioni positive su Steam: 98% di 3041.",
+      "description": "Uscito nel 2023. Recensioni positive su Steam: 98% di 3050.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -785,7 +755,7 @@
     {
       "id": "game-195629",
       "title": "Epic Battle Fantasy 5",
-      "description": "Uscito nel 2018. Recensioni positive su Steam: 98% di 2875.",
+      "description": "Uscito nel 2018. Recensioni positive su Steam: 98% di 2877.",
       "condition": "",
       "category": "",
       "price": 24.99,
@@ -800,7 +770,7 @@
     {
       "id": "game-292016",
       "title": "OneShot: World Machine Edition",
-      "description": "Uscito nel 2024. Recensioni positive su Steam: 98% di 2696.",
+      "description": "Uscito nel 2024. Recensioni positive su Steam: 98% di 2707.",
       "condition": "",
       "category": "",
       "price": 9.99,
@@ -815,7 +785,7 @@
     {
       "id": "game-332097",
       "title": "Well Dweller",
-      "description": "Uscito nel 2026. Recensioni positive su Steam: 98% di 2658.",
+      "description": "Uscito nel 2026. Recensioni positive su Steam: 98% di 2695.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -830,13 +800,13 @@
     {
       "id": "game-308208",
       "title": "Denshattack!",
-      "description": "Uscito nel 2026. Recensioni positive su Steam: 98% di 2637.",
+      "description": "Uscito nel 2026. Recensioni positive su Steam: 98% di 2669.",
       "condition": "",
       "category": "",
       "price": 19.99,
       "currency": "USD",
       "images": [
-        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2524850/03fd4f8c99606d9c446804bb9475b4d2de12f2d3/capsule_231x87.jpg?t=1796316687"
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/2524850/fa21fa32b818bd015545a4778b9f37e89a1b06aa/capsule_231x87_alt_assets_1.jpg?t=1797528893"
       ],
       "url": "https://store.steampowered.com/app/2524850",
       "credit": "Dati: CheapShark. Immagine: Steam",
@@ -845,7 +815,7 @@
     {
       "id": "game-158842",
       "title": "Mad Father",
-      "description": "Uscito nel 2016. Recensioni positive su Steam: 98% di 2620.",
+      "description": "Uscito nel 2016. Recensioni positive su Steam: 98% di 2626.",
       "condition": "",
       "category": "",
       "price": 9.99,
@@ -860,7 +830,7 @@
     {
       "id": "game-294856",
       "title": "Papas Pizzeria Deluxe",
-      "description": "Uscito nel 2024. Recensioni positive su Steam: 98% di 2496.",
+      "description": "Uscito nel 2024. Recensioni positive su Steam: 98% di 2500.",
       "condition": "",
       "category": "",
       "price": 5.99,
@@ -875,7 +845,7 @@
     {
       "id": "game-252414",
       "title": "Monster Prom 3: Monster Roadtrip",
-      "description": "Uscito nel 2022. Recensioni positive su Steam: 98% di 2476.",
+      "description": "Uscito nel 2022. Recensioni positive su Steam: 98% di 2475.",
       "condition": "",
       "category": "",
       "price": 11.99,
@@ -888,30 +858,15 @@
       "creditUrl": "https://www.cheapshark.com"
     },
     {
-      "id": "game-336472",
-      "title": "Playrooms",
-      "description": "Recensioni positive su Steam: 98% di 2382.",
-      "condition": "",
-      "category": "",
-      "price": 6.99,
-      "currency": "USD",
-      "images": [
-        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/5037510/742349f15f98b68e4333995b7c101a515aa07454/capsule_231x87.jpg?t=1796832861"
-      ],
-      "url": "https://store.steampowered.com/app/5037510",
-      "credit": "Dati: CheapShark. Immagine: Steam",
-      "creditUrl": "https://www.cheapshark.com"
-    },
-    {
       "id": "game-323388",
       "title": "Birdwatching Notebook",
-      "description": "Uscito nel 2026. Recensioni positive su Steam: 98% di 2328.",
+      "description": "Uscito nel 2026. Recensioni positive su Steam: 98% di 2345.",
       "condition": "",
       "category": "",
       "price": 9.99,
       "currency": "USD",
       "images": [
-        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4111370/d4a71423180ba0a3dd7a4cdb000a4df30207cc76/capsule_231x87.jpg?t=1796367883"
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4111370/d4a71423180ba0a3dd7a4cdb000a4df30207cc76/capsule_231x87.jpg?t=1797490095"
       ],
       "url": "https://store.steampowered.com/app/4111370",
       "credit": "Dati: CheapShark. Immagine: Steam",
@@ -920,7 +875,7 @@
     {
       "id": "game-302389",
       "title": "StarVaders",
-      "description": "Uscito nel 2025. Recensioni positive su Steam: 98% di 2285.",
+      "description": "Uscito nel 2025. Recensioni positive su Steam: 98% di 2288.",
       "condition": "",
       "category": "",
       "price": 24.99,
@@ -933,9 +888,24 @@
       "creditUrl": "https://www.cheapshark.com"
     },
     {
+      "id": "game-337105",
+      "title": "MONOMOON",
+      "description": "Uscito nel 2026. Recensioni positive su Steam: 98% di 2241.",
+      "condition": "",
+      "category": "",
+      "price": 11.99,
+      "currency": "USD",
+      "images": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3285880/f952731af010fbb871ffcccf6a7c5ba56483bd51/capsule_231x87.jpg?t=1797267909"
+      ],
+      "url": "https://store.steampowered.com/app/3285880",
+      "credit": "Dati: CheapShark. Immagine: Steam",
+      "creditUrl": "https://www.cheapshark.com"
+    },
+    {
       "id": "game-239703",
       "title": "Sucker for Love: First Date",
-      "description": "Uscito nel 2022. Recensioni positive su Steam: 98% di 2167.",
+      "description": "Uscito nel 2022. Recensioni positive su Steam: 98% di 2171.",
       "condition": "",
       "category": "",
       "price": 9.99,
@@ -948,24 +918,24 @@
       "creditUrl": "https://www.cheapshark.com"
     },
     {
-      "id": "game-337105",
-      "title": "MONOMOON",
-      "description": "Uscito nel 2026. Recensioni positive su Steam: 98% di 2104.",
+      "id": "game-317870",
+      "title": "The Artisan of Glimmith",
+      "description": "Uscito nel 2026. Recensioni positive su Steam: 98% di 2010.",
       "condition": "",
       "category": "",
-      "price": 11.99,
+      "price": 12.99,
       "currency": "USD",
       "images": [
-        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/3285880/f952731af010fbb871ffcccf6a7c5ba56483bd51/capsule_231x87.jpg?t=1794850284"
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4160210/7d896360fc774fb032552199ebd63b2138c2e9a9/capsule_231x87_alt_assets_2.jpg?t=1797667848"
       ],
-      "url": "https://store.steampowered.com/app/3285880",
+      "url": "https://store.steampowered.com/app/4160210",
       "credit": "Dati: CheapShark. Immagine: Steam",
       "creditUrl": "https://www.cheapshark.com"
     },
     {
       "id": "game-39",
       "title": "Terraria",
-      "description": "Uscito nel 2011. Recensioni positive su Steam: 97% di 607.413.",
+      "description": "Uscito nel 2011. Recensioni positive su Steam: 97% di 607.698.",
       "condition": "",
       "category": "",
       "price": 9.99,
@@ -980,7 +950,7 @@
     {
       "id": "game-110",
       "title": "Garry's Mod",
-      "description": "Uscito nel 2004. Recensioni positive su Steam: 97% di 545.495.",
+      "description": "Uscito nel 2004. Recensioni positive su Steam: 97% di 545.950.",
       "condition": "",
       "category": "",
       "price": 9.99,
@@ -995,7 +965,7 @@
     {
       "id": "game-276648",
       "title": "Lethal Company",
-      "description": "Recensioni positive su Steam: 97% di 277.134.",
+      "description": "Recensioni positive su Steam: 97% di 277.153.",
       "condition": "",
       "category": "",
       "price": 9.99,
@@ -1010,7 +980,7 @@
     {
       "id": "game-43",
       "title": "Left 4 Dead 2",
-      "description": "Uscito nel 2009. Recensioni positive su Steam: 97% di 235.938.",
+      "description": "Uscito nel 2009. Recensioni positive su Steam: 97% di 236.152.",
       "condition": "",
       "category": "",
       "price": 9.99,
@@ -1025,7 +995,7 @@
     {
       "id": "game-196536",
       "title": "Bloons TD 6",
-      "description": "Uscito nel 2018. Recensioni positive su Steam: 97% di 235.247.",
+      "description": "Uscito nel 2018. Recensioni positive su Steam: 97% di 235.457.",
       "condition": "",
       "category": "",
       "price": 13.99,
@@ -1040,7 +1010,7 @@
     {
       "id": "game-144158",
       "title": "BeamNG.drive",
-      "description": "Uscito nel 2024. Recensioni positive su Steam: 97% di 218.053.",
+      "description": "Uscito nel 2024. Recensioni positive su Steam: 97% di 218.782.",
       "condition": "",
       "category": "",
       "price": 24.99,
@@ -1055,7 +1025,7 @@
     {
       "id": "game-299450",
       "title": "Schedule I",
-      "description": "Recensioni positive su Steam: 97% di 206.472.",
+      "description": "Recensioni positive su Steam: 97% di 206.783.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -1070,7 +1040,7 @@
     {
       "id": "game-165363",
       "title": "Hollow Knight",
-      "description": "Uscito nel 2017. Recensioni positive su Steam: 97% di 188.055.",
+      "description": "Uscito nel 2017. Recensioni positive su Steam: 97% di 188.559.",
       "condition": "",
       "category": "",
       "price": 14.99,
@@ -1085,7 +1055,7 @@
     {
       "id": "game-203431",
       "title": "People Playground",
-      "description": "Uscito nel 2019. Recensioni positive su Steam: 97% di 179.808.",
+      "description": "Uscito nel 2019. Recensioni positive su Steam: 97% di 179.882.",
       "condition": "",
       "category": "",
       "price": 9.99,
@@ -1100,7 +1070,7 @@
     {
       "id": "game-178632",
       "title": "Deep Rock Galactic",
-      "description": "Uscito nel 2020. Recensioni positive su Steam: 97% di 173.021.",
+      "description": "Uscito nel 2020. Recensioni positive su Steam: 97% di 173.124.",
       "condition": "",
       "category": "",
       "price": 29.99,
@@ -1115,7 +1085,7 @@
     {
       "id": "game-220083",
       "title": "ULTRAKILL",
-      "description": "Uscito nel 2020. Recensioni positive su Steam: 97% di 155.050.",
+      "description": "Uscito nel 2020. Recensioni positive su Steam: 97% di 155.352.",
       "condition": "",
       "category": "",
       "price": 29.99,
@@ -1130,7 +1100,7 @@
     {
       "id": "game-93389",
       "title": "Euro Truck Simulator 2",
-      "description": "Uscito nel 2013. Recensioni positive su Steam: 97% di 148.966.",
+      "description": "Uscito nel 2013. Recensioni positive su Steam: 97% di 149.182.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -1145,7 +1115,7 @@
     {
       "id": "game-199566",
       "title": "Satisfactory",
-      "description": "Uscito nel 2024. Recensioni positive su Steam: 97% di 140.477.",
+      "description": "Uscito nel 2024. Recensioni positive su Steam: 97% di 140.664.",
       "condition": "",
       "category": "",
       "price": 39.99,
@@ -1160,7 +1130,7 @@
     {
       "id": "game-154946",
       "title": "RimWorld",
-      "description": "Uscito nel 2018. Recensioni positive su Steam: 97% di 121.349.",
+      "description": "Uscito nel 2018. Recensioni positive su Steam: 97% di 121.474.",
       "condition": "",
       "category": "",
       "price": 34.99,
@@ -1175,7 +1145,7 @@
     {
       "id": "game-310552",
       "title": "Dispatch",
-      "description": "Uscito nel 2025. Recensioni positive su Steam: 97% di 110.648.",
+      "description": "Uscito nel 2025. Recensioni positive su Steam: 97% di 110.823.",
       "condition": "",
       "category": "",
       "price": 29.99,
@@ -1190,7 +1160,7 @@
     {
       "id": "game-149344",
       "title": "American Truck Simulator",
-      "description": "Uscito nel 2016. Recensioni positive su Steam: 97% di 96.685.",
+      "description": "Uscito nel 2016. Recensioni positive su Steam: 97% di 96.795.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -1205,7 +1175,7 @@
     {
       "id": "game-59",
       "title": "Half-Life 2",
-      "description": "Uscito nel 2004. Recensioni positive su Steam: 97% di 92.633.",
+      "description": "Uscito nel 2004. Recensioni positive su Steam: 97% di 92.768.",
       "condition": "",
       "category": "",
       "price": 9.99,
@@ -1220,7 +1190,7 @@
     {
       "id": "game-247173",
       "title": "Stray",
-      "description": "Uscito nel 2022. Recensioni positive su Steam: 97% di 80.527.",
+      "description": "Uscito nel 2022. Recensioni positive su Steam: 97% di 80.608.",
       "condition": "",
       "category": "",
       "price": 29.99,
@@ -1235,7 +1205,7 @@
     {
       "id": "game-175271",
       "title": "Slay the Spire",
-      "description": "Uscito nel 2019. Recensioni positive su Steam: 97% di 77.781.",
+      "description": "Uscito nel 2019. Recensioni positive su Steam: 97% di 77.841.",
       "condition": "",
       "category": "",
       "price": 24.99,
@@ -1250,7 +1220,7 @@
     {
       "id": "game-177485",
       "title": "Celeste",
-      "description": "Uscito nel 2018. Recensioni positive su Steam: 97% di 63.627.",
+      "description": "Uscito nel 2018. Recensioni positive su Steam: 97% di 63.749.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -1265,7 +1235,7 @@
     {
       "id": "game-4667",
       "title": "Mount and Blade Warband",
-      "description": "Uscito nel 2010. Recensioni positive su Steam: 97% di 55.155.",
+      "description": "Uscito nel 2010. Recensioni positive su Steam: 97% di 55.166.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -1280,7 +1250,7 @@
     {
       "id": "game-224533",
       "title": "OMORI",
-      "description": "Uscito nel 2020. Recensioni positive su Steam: 97% di 54.916.",
+      "description": "Uscito nel 2020. Recensioni positive su Steam: 97% di 54.962.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -1295,7 +1265,7 @@
     {
       "id": "game-169019",
       "title": "Ravenfield",
-      "description": "Recensioni positive su Steam: 97% di 46.889.",
+      "description": "Recensioni positive su Steam: 97% di 46.964.",
       "condition": "",
       "category": "",
       "price": 17.99,
@@ -1310,10 +1280,10 @@
     {
       "id": "game-89995",
       "title": "Castle Crashers",
-      "description": "Uscito nel 2012. Recensioni positive su Steam: 97% di 46.781.",
+      "description": "Uscito nel 2012. Recensioni positive su Steam: 97% di 46.809.",
       "condition": "",
       "category": "",
-      "price": 14.99,
+      "price": 33.97,
       "currency": "USD",
       "images": [
         "https://cdn.akamai.steamstatic.com/steam/apps/204360/header.jpg"
@@ -1325,7 +1295,7 @@
     {
       "id": "game-216932",
       "title": "Persona 4 Golden",
-      "description": "Uscito nel 2020. Recensioni positive su Steam: 97% di 46.361.",
+      "description": "Uscito nel 2020. Recensioni positive su Steam: 97% di 46.393.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -1340,7 +1310,7 @@
     {
       "id": "game-103444",
       "title": "POSTAL 2",
-      "description": "Uscito nel 2003. Recensioni positive su Steam: 97% di 44.238.",
+      "description": "Uscito nel 2003. Recensioni positive su Steam: 97% di 44.297.",
       "condition": "",
       "category": "",
       "price": 9.99,
@@ -1355,7 +1325,7 @@
     {
       "id": "game-88611",
       "title": "Dishonored",
-      "description": "Uscito nel 2012. Recensioni positive su Steam: 97% di 40.331.",
+      "description": "Uscito nel 2012. Recensioni positive su Steam: 97% di 40.365.",
       "condition": "",
       "category": "",
       "price": 9.99,
@@ -1370,7 +1340,7 @@
     {
       "id": "game-100587",
       "title": "Papers, Please",
-      "description": "Uscito nel 2013. Recensioni positive su Steam: 97% di 39.954.",
+      "description": "Uscito nel 2013. Recensioni positive su Steam: 97% di 39.977.",
       "condition": "",
       "category": "",
       "price": 9.99,
@@ -1385,10 +1355,10 @@
     {
       "id": "game-229961",
       "title": "PowerWash Simulator",
-      "description": "Uscito nel 2022. Recensioni positive su Steam: 97% di 38.694.",
+      "description": "Uscito nel 2022. Recensioni positive su Steam: 97% di 38.704.",
       "condition": "",
       "category": "",
-      "price": 49.98,
+      "price": 24.99,
       "currency": "USD",
       "images": [
         "https://cdn.akamai.steamstatic.com/steam/apps/1290000/header.jpg"
@@ -1400,7 +1370,7 @@
     {
       "id": "game-88166",
       "title": "South Park: The Stick of Truth",
-      "description": "Uscito nel 2014. Recensioni positive su Steam: 97% di 31.387.",
+      "description": "Uscito nel 2014. Recensioni positive su Steam: 97% di 31.414.",
       "condition": "",
       "category": "",
       "price": 29.99,
@@ -1415,7 +1385,7 @@
     {
       "id": "game-289982",
       "title": "Fields of Mistria",
-      "description": "Uscito nel 2026. Recensioni positive su Steam: 97% di 29.280.",
+      "description": "Uscito nel 2026. Recensioni positive su Steam: 97% di 29.365.",
       "condition": "",
       "category": "",
       "price": 13.99,
@@ -1430,7 +1400,7 @@
     {
       "id": "game-476",
       "title": "Star Wars Empire at War: Gold Pack",
-      "description": "Uscito nel 2007. Recensioni positive su Steam: 97% di 27.036.",
+      "description": "Uscito nel 2007. Recensioni positive su Steam: 97% di 27.052.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -1445,7 +1415,7 @@
     {
       "id": "game-295673",
       "title": "MiSide",
-      "description": "Uscito nel 2024. Recensioni positive su Steam: 97% di 26.507.",
+      "description": "Uscito nel 2024. Recensioni positive su Steam: 97% di 26.553.",
       "condition": "",
       "category": "",
       "price": 14.99,
@@ -1460,7 +1430,7 @@
     {
       "id": "game-210096",
       "title": "The Walking Dead",
-      "description": "Recensioni positive su Steam: 97% di 25.294.",
+      "description": "Recensioni positive su Steam: 97% di 25.330.",
       "condition": "",
       "category": "",
       "price": 14.99,
@@ -1475,10 +1445,10 @@
     {
       "id": "game-109498",
       "title": "BattleBlock Theater",
-      "description": "Uscito nel 2014. Recensioni positive su Steam: 97% di 23.776.",
+      "description": "Uscito nel 2014. Recensioni positive su Steam: 97% di 23.781.",
       "condition": "",
       "category": "",
-      "price": 14.99,
+      "price": 33.97,
       "currency": "USD",
       "images": [
         "https://cdn.akamai.steamstatic.com/steam/apps/238460/header.jpg"
@@ -1490,7 +1460,7 @@
     {
       "id": "game-259111",
       "title": "Crab Champions",
-      "description": "Uscito nel 2023. Recensioni positive su Steam: 97% di 23.477.",
+      "description": "Uscito nel 2023. Recensioni positive su Steam: 97% di 23.499.",
       "condition": "",
       "category": "",
       "price": 9.99,
@@ -1505,7 +1475,7 @@
     {
       "id": "game-200248",
       "title": "Katana ZERO",
-      "description": "Uscito nel 2019. Recensioni positive su Steam: 97% di 22.922.",
+      "description": "Uscito nel 2019. Recensioni positive su Steam: 97% di 22.929.",
       "condition": "",
       "category": "",
       "price": 14.99,
@@ -1520,7 +1490,7 @@
     {
       "id": "game-151505",
       "title": "Hot Dogs, Horseshoes and Hand Grenades",
-      "description": "Uscito nel 2016. Recensioni positive su Steam: 97% di 20.150.",
+      "description": "Uscito nel 2016. Recensioni positive su Steam: 97% di 20.158.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -1535,7 +1505,7 @@
     {
       "id": "game-101913",
       "title": "The Wolf Among Us",
-      "description": "Uscito nel 2013. Recensioni positive su Steam: 97% di 19.288.",
+      "description": "Uscito nel 2013. Recensioni positive su Steam: 97% di 19.297.",
       "condition": "",
       "category": "",
       "price": 14.99,
@@ -1550,7 +1520,7 @@
     {
       "id": "game-218012",
       "title": "Wobbly Life",
-      "description": "Uscito nel 2025. Recensioni positive su Steam: 97% di 18.820.",
+      "description": "Uscito nel 2025. Recensioni positive su Steam: 97% di 18.860.",
       "condition": "",
       "category": "",
       "price": 24.99,
@@ -1565,7 +1535,7 @@
     {
       "id": "game-304398",
       "title": "PRAGMATA",
-      "description": "Uscito nel 2026. Recensioni positive su Steam: 97% di 18.102.",
+      "description": "Uscito nel 2026. Recensioni positive su Steam: 97% di 18.235.",
       "condition": "",
       "category": "",
       "price": 59.99,
@@ -1580,7 +1550,7 @@
     {
       "id": "game-278552",
       "title": "Bopl Battle",
-      "description": "Uscito nel 2023. Recensioni positive su Steam: 97% di 17.557.",
+      "description": "Uscito nel 2023. Recensioni positive su Steam: 97% di 17.582.",
       "condition": "",
       "category": "",
       "price": 9.99,
@@ -1595,7 +1565,7 @@
     {
       "id": "game-172028",
       "title": "DUSK",
-      "description": "Uscito nel 2018. Recensioni positive su Steam: 97% di 17.141.",
+      "description": "Uscito nel 2018. Recensioni positive su Steam: 97% di 17.157.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -1610,7 +1580,7 @@
     {
       "id": "game-256511",
       "title": "Hi-Fi RUSH",
-      "description": "Uscito nel 2023. Recensioni positive su Steam: 97% di 16.356.",
+      "description": "Uscito nel 2023. Recensioni positive su Steam: 97% di 16.362.",
       "condition": "",
       "category": "",
       "price": 29.99,
@@ -1625,7 +1595,7 @@
     {
       "id": "game-204818",
       "title": "The Walking Dead: The Telltale Definitive Series",
-      "description": "Uscito nel 2019. Recensioni positive su Steam: 97% di 14.694.",
+      "description": "Uscito nel 2019. Recensioni positive su Steam: 97% di 14.796.",
       "condition": "",
       "category": "",
       "price": 49.99,
@@ -1640,7 +1610,7 @@
     {
       "id": "game-268784",
       "title": "Pseudoregalia",
-      "description": "Uscito nel 2023. Recensioni positive su Steam: 97% di 14.308.",
+      "description": "Uscito nel 2023. Recensioni positive su Steam: 97% di 14.328.",
       "condition": "",
       "category": "",
       "price": 5.99,
@@ -1655,7 +1625,7 @@
     {
       "id": "game-291712",
       "title": "Tiny Glade",
-      "description": "Uscito nel 2024. Recensioni positive su Steam: 97% di 14.236.",
+      "description": "Uscito nel 2024. Recensioni positive su Steam: 97% di 14.250.",
       "condition": "",
       "category": "",
       "price": 14.99,
@@ -1670,7 +1640,7 @@
     {
       "id": "game-187803",
       "title": "Just Shapes and Beats",
-      "description": "Uscito nel 2018. Recensioni positive su Steam: 97% di 13.671.",
+      "description": "Uscito nel 2018. Recensioni positive su Steam: 97% di 13.687.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -1685,7 +1655,7 @@
     {
       "id": "game-199412",
       "title": "Baba Is You",
-      "description": "Uscito nel 2019. Recensioni positive su Steam: 97% di 12.794.",
+      "description": "Uscito nel 2019. Recensioni positive su Steam: 97% di 12.805.",
       "condition": "",
       "category": "",
       "price": 14.99,
@@ -1700,7 +1670,7 @@
     {
       "id": "game-231509",
       "title": "Doki Doki Literature Club Plus!",
-      "description": "Uscito nel 2021. Recensioni positive su Steam: 97% di 11.798.",
+      "description": "Uscito nel 2021. Recensioni positive su Steam: 97% di 11.879.",
       "condition": "",
       "category": "",
       "price": 14.99,
@@ -1715,7 +1685,7 @@
     {
       "id": "game-238585",
       "title": "Mon Bazou",
-      "description": "Uscito nel 2025. Recensioni positive su Steam: 97% di 11.252.",
+      "description": "Uscito nel 2025. Recensioni positive su Steam: 97% di 11.264.",
       "condition": "",
       "category": "",
       "price": 15.99,
@@ -1730,7 +1700,7 @@
     {
       "id": "game-144246",
       "title": "Duck Game",
-      "description": "Uscito nel 2015. Recensioni positive su Steam: 97% di 11.103.",
+      "description": "Uscito nel 2015. Recensioni positive su Steam: 97% di 11.107.",
       "condition": "",
       "category": "",
       "price": 12.99,
@@ -1745,7 +1715,7 @@
     {
       "id": "game-290488",
       "title": "Tactical Breach Wizards",
-      "description": "Uscito nel 2024. Recensioni positive su Steam: 97% di 10.667.",
+      "description": "Uscito nel 2024. Recensioni positive su Steam: 97% di 10.684.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -1760,7 +1730,7 @@
     {
       "id": "game-199403",
       "title": "Phoenix Wright: Ace Attorney Trilogy",
-      "description": "Uscito nel 2019. Recensioni positive su Steam: 97% di 10.500.",
+      "description": "Uscito nel 2019. Recensioni positive su Steam: 97% di 10.548.",
       "condition": "",
       "category": "",
       "price": 29.99,
@@ -1775,7 +1745,7 @@
     {
       "id": "game-321575",
       "title": "Dead as Disco",
-      "description": "Recensioni positive su Steam: 97% di 10.435.",
+      "description": "Recensioni positive su Steam: 97% di 10.507.",
       "condition": "",
       "category": "",
       "price": 24.99,
@@ -1790,7 +1760,7 @@
     {
       "id": "game-203596",
       "title": "WolfQuest: Anniversary Edition",
-      "description": "Recensioni positive su Steam: 97% di 10.420.",
+      "description": "Recensioni positive su Steam: 97% di 10.436.",
       "condition": "",
       "category": "",
       "price": 29.99,
@@ -1799,6 +1769,36 @@
         "https://cdn.akamai.steamstatic.com/steam/apps/926990/header.jpg"
       ],
       "url": "https://store.steampowered.com/app/926990",
+      "credit": "Dati: CheapShark. Immagine: Steam",
+      "creditUrl": "https://www.cheapshark.com"
+    },
+    {
+      "id": "game-334508",
+      "title": "Probably Stolen - Cyberpunk Shopkeeper Sim",
+      "description": "Recensioni positive su Steam: 97% di 10.368.",
+      "condition": "",
+      "category": "",
+      "price": 37.98,
+      "currency": "USD",
+      "images": [
+        "https://shared.fastly.steamstatic.com/store_item_assets/steam/apps/4348910/be61ce037f66c9a5dc4a8c3ed940cff8af40cfbd/capsule_231x87_alt_assets_3.jpg?t=1797226482"
+      ],
+      "url": "https://store.steampowered.com/app/4348910",
+      "credit": "Dati: CheapShark. Immagine: Steam",
+      "creditUrl": "https://www.cheapshark.com"
+    },
+    {
+      "id": "game-288608",
+      "title": "Until Then",
+      "description": "Uscito nel 2024. Recensioni positive su Steam: 97% di 9992.",
+      "condition": "",
+      "category": "",
+      "price": 19.99,
+      "currency": "USD",
+      "images": [
+        "https://cdn.akamai.steamstatic.com/steam/apps/1574820/header.jpg"
+      ],
+      "url": "https://store.steampowered.com/app/1574820",
       "credit": "Dati: CheapShark. Immagine: Steam",
       "creditUrl": "https://www.cheapshark.com"
     }

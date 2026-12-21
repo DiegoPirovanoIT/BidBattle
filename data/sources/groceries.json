@@ -1,6 +1,6 @@
 {
   "source": "groceries",
-  "generatedAt": "2026-12-14T10:00:29.123Z",
+  "generatedAt": "2026-12-21T01:16:00.338Z",
   "products": [
     {
       "id": "receipt-37997",
@@ -392,7 +392,7 @@
       "currency": "EUR",
       "country": "IT",
       "images": [
-        "https://images.openfoodfacts.org/images/products/000/002/008/3960/front_fr.54.400.jpg",
+        "https://images.openfoodfacts.org/images/products/000/002/008/3960/front_en.79.400.jpg",
         "https://images.openfoodfacts.org/images/products/405/648/993/6183/front_ro.30.400.jpg",
         "https://images.openfoodfacts.org/images/products/433/561/902/9651/front_it.4.400.jpg",
         "https://images.openfoodfacts.org/images/products/405/648/909/8669/front_it.35.400.jpg"
@@ -411,7 +411,7 @@
       "currency": "EUR",
       "country": "IT",
       "images": [
-        "https://images.openfoodfacts.org/images/products/000/002/008/3960/front_fr.54.400.jpg",
+        "https://images.openfoodfacts.org/images/products/000/002/008/3960/front_en.79.400.jpg",
         "https://images.openfoodfacts.org/images/products/405/648/993/6183/front_ro.30.400.jpg",
         "https://images.openfoodfacts.org/images/products/405/648/963/3051/front_it.14.400.jpg",
         "https://images.openfoodfacts.org/images/products/800/267/001/0367/front_it.3.400.jpg"
@@ -535,25 +535,6 @@
       "creditUrl": "https://prices.openfoodfacts.org"
     },
     {
-      "id": "receipt-116228",
-      "title": "Scontrino Superò: 6 prodotti",
-      "description": "Avena Bevanda Vegetale a Base di Avena, Acqua minerale, Kefir gusto mirtillo, Kiwi Polpa Gialla, Nescafe' Classic, 6 x Tartelle cuore di mela.",
-      "condition": "",
-      "category": "",
-      "price": 16.2,
-      "currency": "EUR",
-      "country": "IT",
-      "images": [
-        "https://images.openfoodfacts.org/images/products/800/900/481/1133/front_fr.17.400.jpg",
-        "https://images.openfoodfacts.org/images/products/800/862/700/0030/front_en.3.400.jpg",
-        "https://images.openfoodfacts.org/images/products/800/163/001/1956/front_it.3.400.jpg",
-        "https://images.openfoodfacts.org/images/products/000/008/000/0822/front_it.23.400.jpg"
-      ],
-      "url": null,
-      "credit": "Prezzi: Open Prices (ODbL). Foto: Open Food Facts (CC BY-SA)",
-      "creditUrl": "https://prices.openfoodfacts.org"
-    },
-    {
       "id": "receipt-118435",
       "title": "Scontrino Il Gigante: 5 prodotti",
       "description": "Lasagne gluten free, Meisterbäckers Mehrkorn, Le Bio Croccanti Risette 100% Riso, Le Bio Croccanti Risette Riso e Mais, Grano saraceno Senza Glutine.",
@@ -573,6 +554,25 @@
       "creditUrl": "https://prices.openfoodfacts.org"
     },
     {
+      "id": "receipt-116228",
+      "title": "Scontrino Superò: 6 prodotti",
+      "description": "Avena Bevanda Vegetale a Base di Avena, Acqua minerale, Kefir gusto mirtillo, Kiwi Polpa Gialla, Nescafe' Classic, 6 x Tartelle cuore di mela.",
+      "condition": "",
+      "category": "",
+      "price": 16.2,
+      "currency": "EUR",
+      "country": "IT",
+      "images": [
+        "https://images.openfoodfacts.org/images/products/800/900/481/1133/front_fr.17.400.jpg",
+        "https://images.openfoodfacts.org/images/products/800/862/700/0030/front_en.3.400.jpg",
+        "https://images.openfoodfacts.org/images/products/800/163/001/1956/front_it.3.400.jpg",
+        "https://images.openfoodfacts.org/images/products/000/008/000/0822/front_it.23.400.jpg"
+      ],
+      "url": null,
+      "credit": "Prezzi: Open Prices (ODbL). Foto: Open Food Facts (CC BY-SA)",
+      "creditUrl": "https://prices.openfoodfacts.org"
+    },
+    {
       "id": "receipt-136421",
       "title": "Scontrino Coop: 6 prodotti",
       "description": "Mais super sweet - coop - Cottu a vapore - Mais Dolce, Formaggini Parmigiano Reggiano Schmelzkäse, Scamorzine affumicate, valeriana, Il mio Dado vegetale, Riso soffiato al cioccolato.",
@@ -586,6 +586,25 @@
         "https://images.openfoodfacts.org/images/products/801/072/199/6812/front_en.28.400.jpg",
         "https://images.openfoodfacts.org/images/products/801/227/300/1129/front_it.3.400.jpg",
         "https://images.openfoodfacts.org/images/products/800/112/093/5991/front_it.3.400.jpg"
+      ],
+      "url": null,
+      "credit": "Prezzi: Open Prices (ODbL). Foto: Open Food Facts (CC BY-SA)",
+      "creditUrl": "https://prices.openfoodfacts.org"
+    },
+    {
+      "id": "receipt-152047",
+      "title": "Scontrino Centre Commercial E.Leclerc: 5 prodotti",
+      "description": "La tartelette goût framboise, Cabillaud sauce Citron riz aux petits légumes, Clafoutis aux Abricots, P'tit tigre chocolat, Mini tartelettes pomme.",
+      "condition": "",
+      "category": "",
+      "price": 11.85,
+      "currency": "EUR",
+      "country": "FR",
+      "images": [
+        "https://images.openfoodfacts.org/images/products/356/470/657/2546/front_fr.56.400.jpg",
+        "https://images.openfoodfacts.org/images/products/316/635/393/1402/front_fr.250.400.jpg",
+        "https://images.openfoodfacts.org/images/products/302/329/020/8137/front_fr.88.400.jpg",
+        "https://images.openfoodfacts.org/images/products/021/694/301/9614/front_fr.3.400.jpg"
       ],
       "url": null,
       "credit": "Prezzi: Open Prices (ODbL). Foto: Open Food Facts (CC BY-SA)",
@@ -717,7 +736,7 @@
       "images": [
         "https://images.openfoodfacts.org/images/products/316/635/296/7037/front_fr.125.400.jpg",
         "https://images.openfoodfacts.org/images/products/370/015/750/0695/front_fr.37.400.jpg",
-        "https://images.openfoodfacts.org/images/products/317/973/000/5306/front_fr.60.400.jpg",
+        "https://images.openfoodfacts.org/images/products/317/973/000/5306/front_fr.62.400.jpg",
         "https://images.openfoodfacts.org/images/products/500/015/956/2294/front_fr.31.400.jpg"
       ],
       "url": null,
@@ -793,7 +812,7 @@
       "images": [
         "https://images.openfoodfacts.org/images/products/366/432/091/1599/front_fr.13.400.jpg",
         "https://images.openfoodfacts.org/images/products/336/676/004/2085/front_fr.45.400.jpg",
-        "https://images.openfoodfacts.org/images/products/317/853/042/1132/front_fr.69.400.jpg",
+        "https://images.openfoodfacts.org/images/products/317/853/042/1132/front_fr.98.400.jpg",
         "https://images.openfoodfacts.org/images/products/328/966/421/4603/front_fr.12.400.jpg"
       ],
       "url": null,
@@ -1031,7 +1050,7 @@
     {
       "id": "receipt-62405",
       "title": "Scontrino Centre Commercial E.Leclerc: 5 prodotti",
-      "description": "Galette Moelleuse marbrée chocolat, Paupiette de veau et sauce tomate, pâtes cuites aux œufs, S.PELLEGRINO eau minéral naturelle gazeuse 6x50cl PET, Double Plaisir - Crème lemon curd, Pro+ Yaourt à Boire Stracciatella.",
+      "description": "Galette Moelleuse marbrée chocolat, Paupiette de veau et sauce tomate, pâtes cuites aux œufs, S.PELLEGRINO eau minérale naturelle gazeuse 6x50cl PET, Double Plaisir - Crème lemon curd, Pro+ Yaourt à Boire Stracciatella.",
       "condition": "",
       "category": "",
       "price": 14.23,
@@ -1040,7 +1059,7 @@
       "images": [
         "https://images.openfoodfacts.org/images/products/317/853/042/2733/front_fr.46.400.jpg",
         "https://images.openfoodfacts.org/images/products/336/676/004/2085/front_fr.45.400.jpg",
-        "https://images.openfoodfacts.org/images/products/800/227/004/9941/front_fr.189.400.jpg",
+        "https://images.openfoodfacts.org/images/products/800/227/004/9941/front_fr.191.400.jpg",
         "https://images.openfoodfacts.org/images/products/345/677/000/2183/front_fr.32.400.jpg"
       ],
       "url": null,
@@ -1133,7 +1152,7 @@
       "currency": "EUR",
       "country": "FR",
       "images": [
-        "https://images.openfoodfacts.org/images/products/325/456/004/1264/front_fr.111.400.jpg",
+        "https://images.openfoodfacts.org/images/products/325/456/004/1264/front_en.61.400.jpg",
         "https://images.openfoodfacts.org/images/products/359/671/001/6112/front_fr.140.400.jpg",
         "https://images.openfoodfacts.org/images/products/359/671/044/7756/front_fr.51.400.jpg",
         "https://images.openfoodfacts.org/images/products/308/368/114/8619/front_en.58.400.jpg"
@@ -1191,9 +1210,9 @@
       "country": "FR",
       "images": [
         "https://images.openfoodfacts.org/images/products/359/671/001/6112/front_fr.140.400.jpg",
-        "https://images.openfoodfacts.org/images/products/800/030/031/2102/front_fr.158.400.jpg",
+        "https://images.openfoodfacts.org/images/products/800/030/031/2102/front_fr.166.400.jpg",
         "https://images.openfoodfacts.org/images/products/322/885/700/1231/front_fr.180.400.jpg",
-        "https://images.openfoodfacts.org/images/products/330/274/004/7404/front_fr.611.400.jpg"
+        "https://images.openfoodfacts.org/images/products/330/274/004/7404/front_en.576.400.jpg"
       ],
       "url": null,
       "credit": "Prezzi: Open Prices (ODbL). Foto: Open Food Facts (CC BY-SA)",
@@ -1267,8 +1286,8 @@
       "country": "FR",
       "images": [
         "https://images.openfoodfacts.org/images/products/843/517/707/3939/front_fr.18.400.jpg",
-        "https://images.openfoodfacts.org/images/products/800/030/031/2102/front_fr.158.400.jpg",
-        "https://images.openfoodfacts.org/images/products/359/671/045/9186/front_fr.84.400.jpg",
+        "https://images.openfoodfacts.org/images/products/800/030/031/2102/front_fr.166.400.jpg",
+        "https://images.openfoodfacts.org/images/products/359/671/045/9186/front_fr.93.400.jpg",
         "https://images.openfoodfacts.org/images/products/366/434/630/6591/front_fr.37.400.jpg"
       ],
       "url": null,
@@ -1285,10 +1304,10 @@
       "currency": "EUR",
       "country": "FR",
       "images": [
-        "https://images.openfoodfacts.org/images/products/359/671/038/8455/front_fr.43.400.jpg",
-        "https://images.openfoodfacts.org/images/products/359/671/036/5425/front_fr.108.400.jpg",
-        "https://images.openfoodfacts.org/images/products/359/671/001/5887/front_fr.106.400.jpg",
-        "https://images.openfoodfacts.org/images/products/359/671/055/2184/front_fr.40.400.jpg"
+        "https://images.openfoodfacts.org/images/products/359/671/038/8455/front_fr.48.400.jpg",
+        "https://images.openfoodfacts.org/images/products/359/671/036/5425/front_fr.119.400.jpg",
+        "https://images.openfoodfacts.org/images/products/359/671/001/5887/front_fr.109.400.jpg",
+        "https://images.openfoodfacts.org/images/products/359/671/055/2184/front_fr.49.400.jpg"
       ],
       "url": null,
       "credit": "Prezzi: Open Prices (ODbL). Foto: Open Food Facts (CC BY-SA)",
@@ -1327,25 +1346,6 @@
         "https://images.openfoodfacts.org/images/products/359/671/001/8987/front_fr.110.400.jpg",
         "https://images.openfoodfacts.org/images/products/359/671/041/4765/front_fr.63.400.jpg",
         "https://images.openfoodfacts.org/images/products/324/567/772/3648/front_en.42.400.jpg"
-      ],
-      "url": null,
-      "credit": "Prezzi: Open Prices (ODbL). Foto: Open Food Facts (CC BY-SA)",
-      "creditUrl": "https://prices.openfoodfacts.org"
-    },
-    {
-      "id": "receipt-93738",
-      "title": "Scontrino Auchan: 5 prodotti",
-      "description": "Figolu, Pruneaux d’agen dénoyautés, Crème entière fluide30% mat. gr., Petit beurre, 2 x Emmental râpé.",
-      "condition": "",
-      "category": "",
-      "price": 12.5,
-      "currency": "EUR",
-      "country": "FR",
-      "images": [
-        "https://images.openfoodfacts.org/images/products/762/220/113/3337/front_en.122.400.jpg",
-        "https://images.openfoodfacts.org/images/products/843/517/705/7625/front_fr.23.400.jpg",
-        "https://images.openfoodfacts.org/images/products/359/671/041/8367/front_fr.64.400.jpg",
-        "https://images.openfoodfacts.org/images/products/359/671/019/8153/front_fr.107.400.jpg"
       ],
       "url": null,
       "credit": "Prezzi: Open Prices (ODbL). Foto: Open Food Facts (CC BY-SA)",
@@ -2075,7 +2075,7 @@
     {
       "id": "receipt-145161",
       "title": "Scontrino Delhaize: 28 prodotti",
-      "description": "Bio Half-fat Milk, Bière bio sans alcool, Bière bio sans alcool, Bio Olio extra vergine Di olivia, Super Fruit, Risotto&paella rice, Bière bio sans alcool, Spruiten, Spruiten, Saucisse Polonaise, Krab salade, il gran panettone e altri 16.",
+      "description": "Bio Half-fat Milk, Bière bio sans alcool, Bière bio sans alcool, Bio Olio extra vergine Di olivia, Super fruit - granaatappel, Risotto&paella rice, Bière bio sans alcool, Spruiten, Spruiten, Saucisse Polonaise, Krab salade, il gran panettone e altri 16.",
       "condition": "",
       "category": "",
       "price": 121.36,
@@ -2132,7 +2132,7 @@
     {
       "id": "receipt-140147",
       "title": "Scontrino Delhaize: 25 prodotti",
-      "description": "Peak Protein Alcohol-Free Beer, Thrive Play Beer to Refresh, White vinegar, White vinegar, Rýże basmati TILDA 1kg, Snackpaprika poivron snack, Feta, Activia fraise, Eau etoile, Haver barista edition, Haver barista edition, Concombre e altri 13.",
+      "description": "Peak Protein Alcohol-Free Beer, Thrive Play Beer to Refresh, White vinegar, White vinegar, Rýże basmati TILDA 1kg, Snackpaprika poivron snack, Feta, Activia fraise, Etoile, Haver barista edition, Haver barista edition, Concombre e altri 13.",
       "condition": "",
       "category": "",
       "price": 75.57,
@@ -2851,6 +2851,44 @@
       "creditUrl": "https://prices.openfoodfacts.org"
     },
     {
+      "id": "receipt-150476",
+      "title": "Scontrino Netto City: 5 prodotti",
+      "description": "Kaffee - Eduscho 'Lieblingskaffee', Pausenschnitte, Heimische rote Zwiebeln, Paprika Mix, Kl. I, Tafeläpfel, Sorte Elstar, Kl. II.",
+      "condition": "",
+      "category": "",
+      "price": 13.25,
+      "currency": "EUR",
+      "country": "DE",
+      "images": [
+        "https://images.openfoodfacts.org/images/products/406/144/529/3514/front_de.9.400.jpg",
+        "https://images.openfoodfacts.org/images/products/431/626/850/2399/front_en.6.400.jpg",
+        "https://images.openfoodfacts.org/images/products/431/626/869/7071/front_de.7.400.jpg",
+        "https://images.openfoodfacts.org/images/products/431/152/790/8974/front_de.4.400.jpg"
+      ],
+      "url": null,
+      "credit": "Prezzi: Open Prices (ODbL). Foto: Open Food Facts (CC BY-SA)",
+      "creditUrl": "https://prices.openfoodfacts.org"
+    },
+    {
+      "id": "receipt-149841",
+      "title": "Scontrino Netto City: 10 prodotti",
+      "description": "American Sandwich, 2 x Münchner Hell Alkoholfrei, Frische Vollmilch, 2 x Schlagsahne, Heinz Ketchup, Frühlingsquark Original, 2 x Harzer Roller Minis mit Kümmel, Puszta-Salat, Maasdamer, Gouda mittelalt.",
+      "condition": "",
+      "category": "",
+      "price": 18.55,
+      "currency": "EUR",
+      "country": "DE",
+      "images": [
+        "https://images.openfoodfacts.org/images/products/400/924/900/2437/front_de.44.400.jpg",
+        "https://images.openfoodfacts.org/images/products/406/660/023/1011/front_de.3.400.jpg",
+        "https://images.openfoodfacts.org/images/products/431/626/869/8849/front_en.7.400.jpg",
+        "https://images.openfoodfacts.org/images/products/431/626/855/2363/front_de.38.400.jpg"
+      ],
+      "url": null,
+      "credit": "Prezzi: Open Prices (ODbL). Foto: Open Food Facts (CC BY-SA)",
+      "creditUrl": "https://prices.openfoodfacts.org"
+    },
+    {
       "id": "receipt-148219",
       "title": "Scontrino Netto City: 16 prodotti",
       "description": "2 x Frische Vollmilch, Eier aus Freilandhaltung, Nuss-Nougat-Creme, Schweizer Edel-Zartbitter Schokolade, Mozzarella, Haferbrot \"Das Pure\", Urkorn Vitaminbrot, Kümmel, ganz, Minz-Mix, Kräutertee Melisse-Pfefferminze, Feldsalat, Paprika rot, Champignons e altri 4.",
@@ -2872,7 +2910,7 @@
     {
       "id": "receipt-145996",
       "title": "Scontrino Netto City: 14 prodotti",
-      "description": "2 x Münchner Hell Alkoholfrei, Frische Vollmilch, 2 x Münchner Hell Alkoholfrei, Grüne Jalapeños in Scheiben, feurig scharf, Silberzwiebeln, Frische Vollmilch, Mais Kölbchen, Bayerischer Limburger, Harzer Roller Minis mit Edelschimmel, Gewürzgurken, Heißer Käsegenuss Kräuter, Camembert mild & cremig e altri 2.",
+      "description": "2 x Münchner Hell Alkoholfrei, Frische Vollmilch, 2 x Münchner Hell Alkoholfrei, Grüne Jalapeños in Scheiben, feurig scharf, Silberzwiebeln, Frische Vollmilch, Maiskölbchen, Bayerischer Limburger, Harzer Roller Minis mit Edelschimmel, Gewürzgurken, Heißer Käsegenuss Kräuter, Camembert mild & cremig e altri 2.",
       "condition": "",
       "category": "",
       "price": 23.96,
@@ -3024,7 +3062,7 @@
     {
       "id": "receipt-122539",
       "title": "Scontrino Netto City: 9 prodotti",
-      "description": "2 x Frische Vollmilch, 2 x Münchner Hell Alkoholfrei, Essig-Essenz, 24,9 % Säure, Milchreis Zimt, Milchreis, Schoko, Filterkaffee, Cornflakes, 2 x 4x Maultaschen traditionell schwäbisch, Mineralwasser Medium.",
+      "description": "2 x Frische Vollmilch, 2 x Münchner Hell Alkoholfrei, Essig-Essenz, 24,9 % Säure, Milchreis Zimt, Milchreis - Schoko, Filterkaffee, Cornflakes, 2 x 4x Maultaschen traditionell schwäbisch, Mineralwasser Medium.",
       "condition": "",
       "category": "",
       "price": 17.02,
@@ -3119,7 +3157,7 @@
     {
       "id": "receipt-110062",
       "title": "Scontrino Netto City: 11 prodotti",
-      "description": "Rustikales Dinkelbrot, Frische Vollmilch, Regenbogenforellenfilets, heiß geräuchert, ohne Haut, Milchreis, Schoko, Natur-Radler Alkoholfrei, 4 x Quark, 40 % Fett, 4 x Milchreis Zimt, 4 x Butter, Backerbsen, Äpfel Pink Lady, Recycling-Toilettenpapier, 3-lagig.",
+      "description": "Rustikales Dinkelbrot, 3 x Frische Vollmilch, Regenbogenforellenfilets, heiß geräuchert, ohne Haut, Milchreis - Schoko, Natur-Radler Alkoholfrei, 4 x Quark, 40 % Fett, 4 x Milchreis Zimt, 4 x BUTTER, Backerbsen, Äpfel Pink Lady, Recycling-Toilettenpapier, 3-lagig.",
       "condition": "",
       "category": "",
       "price": 22.59,
@@ -3225,25 +3263,6 @@
         "https://images.openfoodfacts.org/images/products/431/626/866/1683/front_de.21.400.jpg",
         "https://images.openfoodfacts.org/images/products/431/626/821/7057/front_de.22.400.jpg",
         "https://images.openfoodfacts.org/images/products/570/814/700/3292/front_de.34.400.jpg"
-      ],
-      "url": null,
-      "credit": "Prezzi: Open Prices (ODbL). Foto: Open Food Facts (CC BY-SA)",
-      "creditUrl": "https://prices.openfoodfacts.org"
-    },
-    {
-      "id": "receipt-90060",
-      "title": "Scontrino Netto City: 7 prodotti",
-      "description": "Pusta-Salat, Buttertoast, Edamer mild-zart, Joghurt-Erdbeer Schogetten, Eier, Edel-Alpenvollmilch-Haselnuss, Italienischer Rucola.",
-      "condition": "",
-      "category": "",
-      "price": 10.05,
-      "currency": "EUR",
-      "country": "DE",
-      "images": [
-        "https://images.openfoodfacts.org/images/products/431/626/851/7713/front_de.4.400.jpg",
-        "https://images.openfoodfacts.org/images/products/400/924/901/9916/front_de.88.400.jpg",
-        "https://images.openfoodfacts.org/images/products/431/626/860/4918/front_de.34.400.jpg",
-        "https://images.openfoodfacts.org/images/products/400/060/716/4002/front_de.53.400.jpg"
       ],
       "url": null,
       "credit": "Prezzi: Open Prices (ODbL). Foto: Open Food Facts (CC BY-SA)",
@@ -3480,7 +3499,7 @@
     {
       "id": "receipt-120096",
       "title": "Scontrino EDEKA: 7 prodotti",
-      "description": "Zitronensaft aus Zitronensaftkonzentrat, Cola Mix, EDEKA hayunga Paulaner Spezi Zero 20ger Flaschen à 0.5 Liter Kiste zzgl. 2.38 € Pfand 13.99€ plus 3.10€ Pfand 1l 1.00€, Erdbeere-Vanille Konfitüre, Rotes Johannisbeer Gelee Konfitüre, Papiertaschentücher, Papiertaschentücher (4-lagig, 30 Pack à 10 Stück).",
+      "description": "Zitronensaft aus Zitronensaftkonzentrat, Cola Mix, Paulaner Spezi, Erdbeere-Vanille Konfitüre, Rotes Johannisbeer Gelee Konfitüre, Papiertaschentücher, Papiertaschentücher (4-lagig, 30 Pack à 10 Stück).",
       "condition": "",
       "category": "",
       "price": 14.29,
@@ -3537,7 +3556,7 @@
     {
       "id": "receipt-108205",
       "title": "Scontrino EDEKA: 6 prodotti",
-      "description": "Das Bayerische Ei, Erdbeeren, Schafskäse, Almette Natur, Frischkäse Almette Kräuter, Schlagsahne.",
+      "description": "Das Bayerische Ei, Erdbeeren, Schafskäse, Almette Natur, Frischkäse Almette Kräuter, GUT&GÜNSTIG Schlagsahne.",
       "condition": "",
       "category": "",
       "price": 10.34,
@@ -3556,7 +3575,7 @@
     {
       "id": "receipt-104379",
       "title": "Scontrino EDEKA: 8 prodotti",
-      "description": "Almighurt, Pfirsich-Maracuja, weniger süss, 2 x Bergbauern Milch, Hefe, 2 x Schlagsahne, 2 x sooo natürlich WC Papier, Almighurt, Bircher Müsli, Cookie Dough, Strawberry cheesecake.",
+      "description": "Almighurt, Pfirsich-Maracuja, weniger süss, 2 x Bergbauern Milch, Hefe, 2 x GUT&GÜNSTIG Schlagsahne, 2 x sooo natürlich WC Papier, Almighurt, Bircher Müsli, Cookie Dough, Strawberry cheesecake.",
       "condition": "",
       "category": "",
       "price": 14.93,
@@ -3613,7 +3632,7 @@
     {
       "id": "receipt-73565",
       "title": "Scontrino EDEKA: 10 prodotti",
-      "description": "Zitronensaft aus Zitronensaftkonzentrat, Holler Zwetschken Konfitüre, Himbeer Rhababer Konfitüre extra, Blütenhonig, Mozzarella, Eiersalat mit Schnittlauch, Der Große Bauer Vanille Joghurt, Peanut & Choco, Linsen Chips, Sour Cream, 2 x Joghurt Banane Schokobälle.",
+      "description": "Zitronensaft aus Zitronensaftkonzentrat, Holler Zwetschken Konfitüre, Himbeer Rhababer Konfitüre extra, Blütenhonig, Mozzarella, Eiersalat mit Schnittlauch, Der Große Bauer Vanille 4002334113131 Joghurt  mild mit Bourbon Vanillezubereitung, Peanut & Choco, Linsen Chips, Sour Cream, 2 x Joghurt Banane Schokobälle.",
       "condition": "",
       "category": "",
       "price": 17.65,
@@ -3708,7 +3727,7 @@
     {
       "id": "receipt-58516",
       "title": "Scontrino EDEKA: 13 prodotti",
-      "description": "Äpfel Elstar, Kl. I, 3 x Vollbier Hell, 2 x Hefe, Schlagsahne, Almighurt, Joghurt nach griechischer Art, 9,7 % Fett, 2 x Almighurt, Bircher Müsli, Almighurt, Mango-Orange, 3 x Tomatenmark, Mmmax Mandel Karamell, Batterien, LR03 AAA, Alkaline, Linsen Chips, Sour Cream, Speisekartoffeln, Belana, festkochend e altri 1.",
+      "description": "Äpfel Elstar, Kl. I, 3 x Vollbier Hell, 2 x Hefe, GUT&GÜNSTIG Schlagsahne, Almighurt, Joghurt nach griechischer Art, 9,7 % Fett, 2 x Almighurt, Bircher Müsli, Almighurt, Mango-Orange, 3 x Tomatenmark, Mmmax Mandel Karamell, Batterien, LR03 AAA, Alkaline, Linsen Chips, Sour Cream, Speisekartoffeln, Belana, festkochend e altri 1.",
       "condition": "",
       "category": "",
       "price": 24.71,
@@ -3765,7 +3784,7 @@
     {
       "id": "receipt-56164",
       "title": "Scontrino EDEKA: 13 prodotti",
-      "description": "2 x Aubergine, Suppengemüse, Butter, Avocado, Kl. I, angereift, Harzer Käse, 2 x Gnocchi, Joghurt Stracciatella, Landliebe Joghurt Heidelbeere,4067517001551 Joghurt mit 13,5 % Heidelbeerzubereitung, 3,8 % Fett im Milchanteil, Joghurt Aprikose, Joghurt mit 13,5 % Aprikosenzubereitung, 3,8 % Fett im Milchanteil, Dinkelmehl Type 1050, Weizenmehl Type 550, Weizenmehl Type 405 Bio e altri 1.",
+      "description": "2 x Aubergine, Suppengemüse, Butter, Avocado, Kl. I, angereift, Harzer Käse, 2 x Gnocchi, Joghurt Stracciatella, Landliebe Joghurt Heidelbeere, Joghurt Aprikose, Joghurt mit 13,5 % Aprikosenzubereitung, 3,8 % Fett im Milchanteil, Dinkelmehl Type 1050, Weizenmehl Type 550, Weizenmehl Type 405 Bio e altri 1.",
       "condition": "",
       "category": "",
       "price": 19.99,
@@ -3784,7 +3803,7 @@
     {
       "id": "receipt-53269",
       "title": "Scontrino EDEKA: 11 prodotti",
-      "description": "Pfannengemüse Bauern Art, 2 x Fischstäbchen, Bayrische Rote Bete in Scheiben, Selleriesalat in Streifen, Pesto rot, Bio Ketchup 500ml, Delikatess Remoulade, Camembert-Creme Natur, Grand Dessert - Double Choc, Grand Dessert Dark Chocolate, Grand Dessert Typ Pistazie.",
+      "description": "Pfannengemüse Bauern Art, 2 x Fischstäbchen, Bayrische Rote Bete in Scheiben, Selleriesalat in Streifen, Pesto rot, Bio Ketchup 500ml, Delikatess Remoulade, ALPENHAIN Camembert-Creme Natur Aus der Kühlung 1.49€ 125g. Becher 1kg 11.92€, Grand Dessert - Double Choc, Grand Dessert Dark Chocolate, Grand Dessert Typ Pistazie.",
       "condition": "",
       "category": "",
       "price": 17.24,
@@ -3814,25 +3833,6 @@
         "https://images.openfoodfacts.org/images/products/431/150/144/6379/front_de.15.400.jpg",
         "https://images.openfoodfacts.org/images/products/431/150/104/0898/front_de.16.400.jpg",
         "https://images.openfoodfacts.org/images/products/000/004/223/0281/front_de.47.400.jpg"
-      ],
-      "url": null,
-      "credit": "Prezzi: Open Prices (ODbL). Foto: Open Food Facts (CC BY-SA)",
-      "creditUrl": "https://prices.openfoodfacts.org"
-    },
-    {
-      "id": "receipt-51142",
-      "title": "Scontrino EDEKA: 6 prodotti",
-      "description": "Grana Padano, Heimische Äpfel, Orecchiette, Nudeln, 4 x Linguine n° 7, 2 x Nudeln Casareccia n°88, Fusilli No. 34.",
-      "condition": "",
-      "category": "",
-      "price": 18.2,
-      "currency": "EUR",
-      "country": "DE",
-      "images": [
-        "https://images.openfoodfacts.org/images/products/431/150/107/5265/front_de.16.400.jpg",
-        "https://images.openfoodfacts.org/images/products/431/153/218/0020/front_de.15.400.jpg",
-        "https://images.openfoodfacts.org/images/products/800/125/012/0915/front_fr.29.400.jpg",
-        "https://images.openfoodfacts.org/images/products/800/125/012/0076/front_es.123.400.jpg"
       ],
       "url": null,
       "credit": "Prezzi: Open Prices (ODbL). Foto: Open Food Facts (CC BY-SA)",
