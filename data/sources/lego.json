@@ -1,6 +1,6 @@
 {
   "source": "lego",
-  "generatedAt": "2026-12-21T01:16:04.928Z",
+  "generatedAt": "2026-12-28T02:08:02.708Z",
   "products": [
     {
       "id": "lego-48423",
@@ -1278,36 +1278,6 @@
       "creditUrl": "https://brickset.com"
     },
     {
-      "id": "lego-51650",
-      "title": "Tower Bridge (21067)",
-      "description": "Set LEGO Architecture del 2026, 3745 pezzi.",
-      "condition": "",
-      "category": "",
-      "price": 299.99,
-      "currency": "EUR",
-      "images": [
-        "https://images.brickset.com/sets/images/21067-1.jpg"
-      ],
-      "url": "https://brickset.com/sets/21067-1",
-      "credit": "Dati e immagine: Brickset",
-      "creditUrl": "https://brickset.com"
-    },
-    {
-      "id": "lego-53313",
-      "title": "Downton Abbey (21373)",
-      "description": "Set LEGO Ideas del 2026, 4711 pezzi.",
-      "condition": "",
-      "category": "",
-      "price": 299.99,
-      "currency": "EUR",
-      "images": [
-        "https://images.brickset.com/sets/images/21373-1.jpg"
-      ],
-      "url": "https://brickset.com/sets/21373-1",
-      "credit": "Dati e immagine: Brickset",
-      "creditUrl": "https://brickset.com"
-    },
-    {
       "id": "lego-52992",
       "title": "Godzilla (21375)",
       "description": "Set LEGO Ideas del 2026, 5363 pezzi.",
@@ -1319,21 +1289,6 @@
         "https://images.brickset.com/sets/images/21375-1.jpg"
       ],
       "url": "https://brickset.com/sets/21375-1",
-      "credit": "Dati e immagine: Brickset",
-      "creditUrl": "https://brickset.com"
-    },
-    {
-      "id": "lego-52671",
-      "title": "Chicken Jockey (21582)",
-      "description": "Set LEGO Minecraft del 2026, 344 pezzi.",
-      "condition": "",
-      "category": "",
-      "price": 29.99,
-      "currency": "EUR",
-      "images": [
-        "https://images.brickset.com/sets/images/21582-1.jpg"
-      ],
-      "url": "https://brickset.com/sets/21582-1",
       "credit": "Dati e immagine: Brickset",
       "creditUrl": "https://brickset.com"
     },
@@ -1379,21 +1334,6 @@
         "https://images.brickset.com/sets/images/21592-1.jpg"
       ],
       "url": "https://brickset.com/sets/21592-1",
-      "credit": "Dati e immagine: Brickset",
-      "creditUrl": "https://brickset.com"
-    },
-    {
-      "id": "lego-51775",
-      "title": "The Skeleton (21594)",
-      "description": "Set LEGO Minecraft del 2026, 502 pezzi.",
-      "condition": "",
-      "category": "",
-      "price": 44.99,
-      "currency": "EUR",
-      "images": [
-        "https://images.brickset.com/sets/images/21594-1.jpg"
-      ],
-      "url": "https://brickset.com/sets/21594-1",
       "credit": "Dati e immagine: Brickset",
       "creditUrl": "https://brickset.com"
     },
@@ -1514,21 +1454,6 @@
         "https://images.brickset.com/sets/images/31392-1.jpg"
       ],
       "url": "https://brickset.com/sets/31392-1",
-      "credit": "Dati e immagine: Brickset",
-      "creditUrl": "https://brickset.com"
-    },
-    {
-      "id": "lego-52738",
-      "title": "Red Panda (31394)",
-      "description": "Set LEGO Creator del 2026, 297 pezzi.",
-      "condition": "",
-      "category": "",
-      "price": 29.99,
-      "currency": "EUR",
-      "images": [
-        "https://images.brickset.com/sets/images/31394-1.jpg"
-      ],
-      "url": "https://brickset.com/sets/31394-1",
       "credit": "Dati e immagine: Brickset",
       "creditUrl": "https://brickset.com"
     },
@@ -1923,21 +1848,6 @@
       "creditUrl": "https://brickset.com"
     },
     {
-      "id": "lego-52652",
-      "title": "Nature Glamping Cabin (42682)",
-      "description": "Set LEGO Friends del 2026, 295 pezzi.",
-      "condition": "",
-      "category": "",
-      "price": 24.99,
-      "currency": "EUR",
-      "images": [
-        "https://images.brickset.com/sets/images/42682-1.jpg"
-      ],
-      "url": "https://brickset.com/sets/42682-1",
-      "credit": "Dati e immagine: Brickset",
-      "creditUrl": "https://brickset.com"
-    },
-    {
       "id": "lego-51739",
       "title": "Fun Indoor Playground (42686)",
       "description": "Set LEGO Friends del 2026, 668 pezzi.",
@@ -2249,6 +2159,96 @@
         "https://images.brickset.com/sets/images/43235-1.jpg"
       ],
       "url": "https://brickset.com/sets/43235-1",
+      "credit": "Dati e immagine: Brickset",
+      "creditUrl": "https://brickset.com"
+    },
+    {
+      "id": "lego-48411",
+      "title": "Mirabel's Photo Frame and Jewellery Box (43239)",
+      "description": "Set LEGO Disney del 2024, 334 pezzi.",
+      "condition": "",
+      "category": "",
+      "price": 29.99,
+      "currency": "EUR",
+      "images": [
+        "https://images.brickset.com/sets/images/43239-1.jpg"
+      ],
+      "url": "https://brickset.com/sets/43239-1",
+      "credit": "Dati e immagine: Brickset",
+      "creditUrl": "https://brickset.com"
+    },
+    {
+      "id": "lego-48983",
+      "title": "Antonio's Animal Sanctuary (43251)",
+      "description": "Set LEGO Disney del 2024, 310 pezzi.",
+      "condition": "",
+      "category": "",
+      "price": 39.99,
+      "currency": "EUR",
+      "images": [
+        "https://images.brickset.com/sets/images/43251-1.jpg"
+      ],
+      "url": "https://brickset.com/sets/43251-1",
+      "credit": "Dati e immagine: Brickset",
+      "creditUrl": "https://brickset.com"
+    },
+    {
+      "id": "lego-50887",
+      "title": "Anna's Sleigh Adventure (43256)",
+      "description": "Set LEGO Disney del 2025, 192 pezzi.",
+      "condition": "",
+      "category": "",
+      "price": 39.99,
+      "currency": "EUR",
+      "images": [
+        "https://images.brickset.com/sets/images/43256-1.jpg"
+      ],
+      "url": "https://brickset.com/sets/43256-1",
+      "credit": "Dati e immagine: Brickset",
+      "creditUrl": "https://brickset.com"
+    },
+    {
+      "id": "lego-50653",
+      "title": "Encanto Mini House (43261)",
+      "description": "Set LEGO Disney del 2025, 186 pezzi.",
+      "condition": "",
+      "category": "",
+      "price": 19.99,
+      "currency": "EUR",
+      "images": [
+        "https://images.brickset.com/sets/images/43261-1.jpg"
+      ],
+      "url": "https://brickset.com/sets/43261-1",
+      "credit": "Dati e immagine: Brickset",
+      "creditUrl": "https://brickset.com"
+    },
+    {
+      "id": "lego-51222",
+      "title": "Princess Castle & Royal Pets (43267)",
+      "description": "Set LEGO Disney del 2025, 787 pezzi.",
+      "condition": "",
+      "category": "",
+      "price": 119.99,
+      "currency": "EUR",
+      "images": [
+        "https://images.brickset.com/sets/images/43267-1.jpg"
+      ],
+      "url": "https://brickset.com/sets/43267-1",
+      "credit": "Dati e immagine: Brickset",
+      "creditUrl": "https://brickset.com"
+    },
+    {
+      "id": "lego-50491",
+      "title": "Moana's Adventure Canoe (43270)",
+      "description": "Set LEGO Disney del 2025, 529 pezzi.",
+      "condition": "",
+      "category": "",
+      "price": 59.99,
+      "currency": "EUR",
+      "images": [
+        "https://images.brickset.com/sets/images/43270-1.jpg"
+      ],
+      "url": "https://brickset.com/sets/43270-1",
       "credit": "Dati e immagine: Brickset",
       "creditUrl": "https://brickset.com"
     }
