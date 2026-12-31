@@ -1,65 +1,25 @@
 {
   "source": "surplus",
-  "generatedAt": "2026-12-30T02:40:54.006Z",
+  "generatedAt": "2026-12-31T02:38:32.232Z",
   "products": [
     {
-      "id": "gsa-4-1-QSC-I-27-110-009",
-      "title": "Misc. Property",
-      "description": "Messo all'asta da Department of Medicine and Surgery, a VANCOUVER (WA).",
+      "id": "gsa-4-1-QSC-I-27-121-001",
+      "title": "22 Pallets Miscellaneous Elevator Parts (1 LOT)",
+      "description": "Messo all'asta da Jet Propulsion Laboratory, a PASADENA (CA).",
       "condition": "",
       "category": "Varie",
-      "price": 4666,
+      "price": 1565,
       "currency": "USD",
       "images": [
-        "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/41QSCI27110009.jpg"
+        "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/41QSCI27121001.jpg"
       ],
-      "url": "https://www.gsaauctions.gov/auctions/preview/386384",
+      "url": "https://www.gsaauctions.gov/auctions/preview/386089",
       "credit": "Dati e foto: GSA Auctions, governo USA",
       "creditUrl": "https://www.gsaauctions.gov",
       "auction": {
-        "startsAt": "2026-12-16",
-        "endsAt": "2026-12-30",
+        "startsAt": "2026-12-21",
+        "endsAt": "2026-12-31",
         "bidders": 3
-      }
-    },
-    {
-      "id": "gsa-4-1-QSC-I-27-110-010",
-      "title": "Philips IntelliVue MX40 Wearable Patient Monitors",
-      "description": "Messo all'asta da Department of Medicine and Surgery, a VANCOUVER (WA).",
-      "condition": "",
-      "category": "Elettronica",
-      "price": 52260,
-      "currency": "USD",
-      "images": [
-        "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/41QSCI27110010.jpg"
-      ],
-      "url": "https://www.gsaauctions.gov/auctions/preview/386385",
-      "credit": "Dati e foto: GSA Auctions, governo USA",
-      "creditUrl": "https://www.gsaauctions.gov",
-      "auction": {
-        "startsAt": "2026-12-16",
-        "endsAt": "2026-12-30",
-        "bidders": 4
-      }
-    },
-    {
-      "id": "gsa-4-1-QSC-I-27-110-020",
-      "title": "HP EliteBook Laptops",
-      "description": "Messo all'asta da Department of Medicine and Surgery, a PORTLAND (OR).",
-      "condition": "",
-      "category": "Elettronica",
-      "price": 700,
-      "currency": "USD",
-      "images": [
-        "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/41QSCI27110020.jpg"
-      ],
-      "url": "https://www.gsaauctions.gov/auctions/preview/386395",
-      "credit": "Dati e foto: GSA Auctions, governo USA",
-      "creditUrl": "https://www.gsaauctions.gov",
-      "auction": {
-        "startsAt": "2026-12-16",
-        "endsAt": "2026-12-30",
-        "bidders": 6
       }
     },
     {
@@ -68,7 +28,7 @@
       "description": "Messo all'asta da Federal Supply Service, Personal Property Centers, a Tumwater (WA).",
       "condition": "",
       "category": "Varie",
-      "price": 1510,
+      "price": 2510,
       "currency": "USD",
       "images": [
         "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/41QSCI27127001.jpg"
@@ -79,7 +39,7 @@
       "auction": {
         "startsAt": "2026-12-17",
         "endsAt": "2026-12-31",
-        "bidders": 4
+        "bidders": 5
       }
     },
     {
@@ -88,7 +48,7 @@
       "description": "Messo all'asta da Federal Supply Service, Personal Property Centers, a Tumwater (WA).",
       "condition": "",
       "category": "Varie",
-      "price": 5260,
+      "price": 7650,
       "currency": "USD",
       "images": [
         "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/41QSCI27127002.jpg"
@@ -99,7 +59,7 @@
       "auction": {
         "startsAt": "2026-12-17",
         "endsAt": "2026-12-31",
-        "bidders": 11
+        "bidders": 12
       }
     },
     {
@@ -108,7 +68,7 @@
       "description": "Messo all'asta da Federal Supply Service, Personal Property Centers, a Tumwater (WA).",
       "condition": "",
       "category": "Varie",
-      "price": 580,
+      "price": 670,
       "currency": "USD",
       "images": [
         "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/41QSCI27127003.jpg"
@@ -119,7 +79,7 @@
       "auction": {
         "startsAt": "2026-12-17",
         "endsAt": "2026-12-31",
-        "bidders": 5
+        "bidders": 6
       }
     },
     {
@@ -128,7 +88,7 @@
       "description": "Messo all'asta da Federal Supply Service, Personal Property Centers, a Indianapolis (IN).",
       "condition": "",
       "category": "Macchinari",
-      "price": 260,
+      "price": 305,
       "currency": "USD",
       "images": [
         "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/21QSCI27105002.jpg"
@@ -188,7 +148,7 @@
       "description": "Messo all'asta da Department of Medicine and Surgery, a BROCKTON (MA).",
       "condition": "",
       "category": "Macchinari",
-      "price": 1500,
+      "price": 2061,
       "currency": "USD",
       "images": [
         "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/11QSCI27085016.jpg"
@@ -203,12 +163,72 @@
       }
     },
     {
+      "id": "gsa-1-1-QSC-I-27-085-023",
+      "title": "EQUIPMENT TRAILER",
+      "description": "Messo all'asta da Department of Medicine and Surgery, a DAYTON (OH).",
+      "condition": "",
+      "category": "Veicoli",
+      "price": 459,
+      "currency": "USD",
+      "images": [
+        "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/11QSCI27085023.jpg"
+      ],
+      "url": "https://www.gsaauctions.gov/auctions/preview/386850",
+      "credit": "Dati e foto: GSA Auctions, governo USA",
+      "creditUrl": "https://www.gsaauctions.gov",
+      "auction": {
+        "startsAt": "2026-12-28",
+        "endsAt": "2027-01-04",
+        "bidders": 3
+      }
+    },
+    {
+      "id": "gsa-1-1-QSC-I-27-085-031",
+      "title": "Audiometers",
+      "description": "Messo all'asta da Department of Medicine and Surgery, a LEBANON (PA).",
+      "condition": "",
+      "category": "Varie",
+      "price": 909,
+      "currency": "USD",
+      "images": [
+        "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/11QSCI27085031.jpg"
+      ],
+      "url": "https://www.gsaauctions.gov/auctions/preview/386858",
+      "credit": "Dati e foto: GSA Auctions, governo USA",
+      "creditUrl": "https://www.gsaauctions.gov",
+      "auction": {
+        "startsAt": "2026-12-28",
+        "endsAt": "2027-01-04",
+        "bidders": 3
+      }
+    },
+    {
+      "id": "gsa-1-1-QSC-I-27-085-046",
+      "title": "BIO-MED TESTING EQUIPMENT",
+      "description": "Messo all'asta da Department of Medicine and Surgery, a RICHMOND (VA).",
+      "condition": "",
+      "category": "Macchinari",
+      "price": 500,
+      "currency": "USD",
+      "images": [
+        "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/11QSCI27085046.jpg"
+      ],
+      "url": "https://www.gsaauctions.gov/auctions/preview/386868",
+      "credit": "Dati e foto: GSA Auctions, governo USA",
+      "creditUrl": "https://www.gsaauctions.gov",
+      "auction": {
+        "startsAt": "2026-12-28",
+        "endsAt": "2027-01-04",
+        "bidders": 3
+      }
+    },
+    {
       "id": "gsa-1-1-QSC-I-27-085-052",
       "title": "HP and DELL COMPUTERS",
       "description": "Messo all'asta da Department of Veterans Affairs, a Canandaigua (NY).",
       "condition": "",
       "category": "Elettronica",
-      "price": 180,
+      "price": 810,
       "currency": "USD",
       "images": [
         "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/11QSCI27085052.jpg"
@@ -219,7 +239,27 @@
       "auction": {
         "startsAt": "2026-12-28",
         "endsAt": "2027-01-04",
-        "bidders": 7
+        "bidders": 9
+      }
+    },
+    {
+      "id": "gsa-1-1-QSC-I-27-102-001",
+      "title": "Safe Boat",
+      "description": "Messo all'asta da United States Coast Guard, a PORTSMOUTH (VA).",
+      "condition": "",
+      "category": "Barche",
+      "price": 5125,
+      "currency": "USD",
+      "images": [
+        "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/11QSCI27102001.jpg"
+      ],
+      "url": "https://www.gsaauctions.gov/auctions/preview/386934",
+      "credit": "Dati e foto: GSA Auctions, governo USA",
+      "creditUrl": "https://www.gsaauctions.gov",
+      "auction": {
+        "startsAt": "2026-12-28",
+        "endsAt": "2027-01-04",
+        "bidders": 3
       }
     },
     {
@@ -248,7 +288,7 @@
       "description": "Messo all'asta da Natural Resources Conservation Service, a ROBSTOWN (TX).",
       "condition": "",
       "category": "Veicoli",
-      "price": 7330,
+      "price": 8073,
       "currency": "USD",
       "images": [
         "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/31QSCI27133003.jpg"
@@ -259,7 +299,7 @@
       "auction": {
         "startsAt": "2026-12-22",
         "endsAt": "2027-01-05",
-        "bidders": 7
+        "bidders": 8
       }
     },
     {
@@ -328,7 +368,7 @@
       "description": "Messo all'asta da Natural Resources Conservation Service, a ROSENBERG (TX).",
       "condition": "",
       "category": "Veicoli",
-      "price": 6185,
+      "price": 7663,
       "currency": "USD",
       "images": [
         "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/31QSCI27133007.jpg"
@@ -339,7 +379,7 @@
       "auction": {
         "startsAt": "2026-12-22",
         "endsAt": "2027-01-05",
-        "bidders": 6
+        "bidders": 8
       }
     },
     {
@@ -368,7 +408,7 @@
       "description": "Messo all'asta da Bureau of Land Management, a Montrose (CO).",
       "condition": "",
       "category": "Varie",
-      "price": 218,
+      "price": 225,
       "currency": "USD",
       "images": [
         "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/31QSCI27133010.jpg"
@@ -463,12 +503,92 @@
       }
     },
     {
+      "id": "gsa-2-1-QSC-V-27-003-001",
+      "title": "2012 FORD ESCAPE  -  PREVIOUS DAMAGE TO FRONT RIGHT",
+      "description": "Messo all'asta da Drug Enforcement Administration, a EMINENCE (KY).",
+      "condition": "",
+      "category": "Veicoli",
+      "price": 2760,
+      "currency": "USD",
+      "images": [
+        "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/21QSCV27003001.jpg"
+      ],
+      "url": "https://www.gsaauctions.gov/auctions/preview/386798",
+      "credit": "Dati e foto: GSA Auctions, governo USA",
+      "creditUrl": "https://www.gsaauctions.gov",
+      "auction": {
+        "startsAt": "2026-12-29",
+        "endsAt": "2027-01-05",
+        "bidders": 3
+      }
+    },
+    {
+      "id": "gsa-2-1-QSC-V-27-003-004",
+      "title": "2020 DODGE CHARGER - TRANSMISSION NEEDS TO BE REPLACED",
+      "description": "Messo all'asta da Drug Enforcement Administration, a Caseyville (IL).",
+      "condition": "",
+      "category": "Veicoli",
+      "price": 1900,
+      "currency": "USD",
+      "images": [
+        "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/21QSCV27003004.jpg"
+      ],
+      "url": "https://www.gsaauctions.gov/auctions/preview/386801",
+      "credit": "Dati e foto: GSA Auctions, governo USA",
+      "creditUrl": "https://www.gsaauctions.gov",
+      "auction": {
+        "startsAt": "2026-12-29",
+        "endsAt": "2027-01-05",
+        "bidders": 3
+      }
+    },
+    {
+      "id": "gsa-2-1-QSC-V-27-003-012",
+      "title": "2010 CHEVROLET CAMARO - TRANSMISSION LINE LEAKING",
+      "description": "Messo all'asta da Drug Enforcement Administration, a BELLEVILLE (MI).",
+      "condition": "",
+      "category": "Veicoli",
+      "price": 2400,
+      "currency": "USD",
+      "images": [
+        "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/21QSCV27003012.jpg"
+      ],
+      "url": "https://www.gsaauctions.gov/auctions/preview/386807",
+      "credit": "Dati e foto: GSA Auctions, governo USA",
+      "creditUrl": "https://www.gsaauctions.gov",
+      "auction": {
+        "startsAt": "2026-12-29",
+        "endsAt": "2027-01-05",
+        "bidders": 4
+      }
+    },
+    {
+      "id": "gsa-2-1-QSC-V-27-003-027",
+      "title": "2024 NISSAN ROGUE - FRONT  BODY DAMAGE",
+      "description": "Messo all'asta da Drug Enforcement Administration, a Macon (GA).",
+      "condition": "",
+      "category": "Veicoli",
+      "price": 2100,
+      "currency": "USD",
+      "images": [
+        "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/21QSCV27003027.jpg"
+      ],
+      "url": "https://www.gsaauctions.gov/auctions/preview/386822",
+      "credit": "Dati e foto: GSA Auctions, governo USA",
+      "creditUrl": "https://www.gsaauctions.gov",
+      "auction": {
+        "startsAt": "2026-12-29",
+        "endsAt": "2027-01-05",
+        "bidders": 4
+      }
+    },
+    {
       "id": "gsa-2-1-QSC-V-27-003-029",
       "title": "2016 LEXUS GS 200T",
       "description": "Messo all'asta da Drug Enforcement Administration, a MARKHAM (IL).",
       "condition": "",
       "category": "Veicoli",
-      "price": 2400,
+      "price": 8208,
       "currency": "USD",
       "images": [
         "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/21QSCV27003029.jpg"
@@ -479,7 +599,27 @@
       "auction": {
         "startsAt": "2026-12-29",
         "endsAt": "2027-01-05",
-        "bidders": 3
+        "bidders": 7
+      }
+    },
+    {
+      "id": "gsa-2-1-QSC-V-27-003-030",
+      "title": "2019 RAM 1500 -  ENGINE NEEDS TO BE REPLACED",
+      "description": "Messo all'asta da Drug Enforcement Administration, a GROVE CITY (OH).",
+      "condition": "",
+      "category": "Veicoli",
+      "price": 5000,
+      "currency": "USD",
+      "images": [
+        "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/21QSCV27003030.jpg"
+      ],
+      "url": "https://www.gsaauctions.gov/auctions/preview/386825",
+      "credit": "Dati e foto: GSA Auctions, governo USA",
+      "creditUrl": "https://www.gsaauctions.gov",
+      "auction": {
+        "startsAt": "2026-12-29",
+        "endsAt": "2027-01-05",
+        "bidders": 4
       }
     },
     {
@@ -488,7 +628,7 @@
       "description": "Messo all'asta da Drug Enforcement Administration, a Carolina (PR).",
       "condition": "",
       "category": "Veicoli",
-      "price": 2545,
+      "price": 11020,
       "currency": "USD",
       "images": [
         "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/11QSCI27106001.jpg"
@@ -499,7 +639,47 @@
       "auction": {
         "startsAt": "2026-12-29",
         "endsAt": "2027-01-05",
-        "bidders": 3
+        "bidders": 10
+      }
+    },
+    {
+      "id": "gsa-3-1-QSC-I-27-134-006",
+      "title": "2021 Chevrolet 4X4 Truck",
+      "description": "Messo all'asta da Animal and Plant Health Inspection Service, a Sherwood (AR).",
+      "condition": "",
+      "category": "Veicoli",
+      "price": 775,
+      "currency": "USD",
+      "images": [
+        "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/31QSCI27134006.jpg"
+      ],
+      "url": "https://www.gsaauctions.gov/auctions/preview/387111",
+      "credit": "Dati e foto: GSA Auctions, governo USA",
+      "creditUrl": "https://www.gsaauctions.gov",
+      "auction": {
+        "startsAt": "2026-12-30",
+        "endsAt": "2027-01-06",
+        "bidders": 4
+      }
+    },
+    {
+      "id": "gsa-3-1-QSC-I-27-134-019",
+      "title": "2011 Ford E350 Van",
+      "description": "Messo all'asta da National Park Service, a Mountainair (NM).",
+      "condition": "",
+      "category": "Veicoli",
+      "price": 2825,
+      "currency": "USD",
+      "images": [
+        "https://www.ppms.gov/gw/auction/ppms/api/v1/auction/image/31QSCI27134019.jpg"
+      ],
+      "url": "https://www.gsaauctions.gov/auctions/preview/387124",
+      "credit": "Dati e foto: GSA Auctions, governo USA",
+      "creditUrl": "https://www.gsaauctions.gov",
+      "auction": {
+        "startsAt": "2026-12-30",
+        "endsAt": "2027-01-06",
+        "bidders": 4
       }
     },
     {
